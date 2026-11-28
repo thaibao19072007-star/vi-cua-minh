@@ -1,4 +1,4 @@
-FINANCE PRO 7.0 — SOVEREIGN ALPHA 1 (bản thử nghiệm)
+FINANCE PRO 7.0 — SOVEREIGN ALPHA 2 (bản thử nghiệm)
 
 CẬP NHẬT WEBSITE
 1. Trong V6, mở kho, xuất bản sao mã hóa cục bộ và bản máy chủ. Kiểm tra giải mã, giữ riêng mật khẩu. Không đưa các tệp sao lưu hoặc khóa lên GitHub.
@@ -17,3 +17,11 @@ Báo cáo > Scenario Studio > Mở. Dự báo 30,90,180,365 ngày từ giao dị
 
 GIỚI HẠN
 V7 Alpha giữ kho mã hóa, định dạng dữ liệu, mã máy chủ cũ; chưa chuyển sang Argon2id, Passkey PRF, R2 tự động, per-transaction sync, revocation, hostname riêng hay TypeScript/Vite. CSP cũ còn connect-src HTTPS rộng. Chưa kiểm toán ASVS hay thử Safari thật. Recovery Key chỉ dùng cho tệp sao lưu mới. Không coi bản alpha là dịch vụ tài chính đã kiểm toán.
+
+
+ALPHA 2 — QUẢN LÝ KHÓA BẢN SAO
+- Từ Alpha 1 có thể cập nhật trực tiếp toàn bộ 20 file. Không thay đổi kho cục bộ, Cloudflare hoặc token. Sao lưu V7 hiện tại trước. Kiểm tra nhãn FINANCE PRO · 7.0 A2.
+- Cài đặt > Sovereign Recovery > Xoay toàn bộ khóa bản sao. Chọn tệp V7 đã sao lưu, nhập mật khẩu hoặc Recovery Key cũ; đặt mật khẩu mới khác mật khẩu cũ và lưu riêng Recovery Key mới. Tệp xuất mới được mã hóa bằng DEK mới, xác minh cả hai cách mở trước khi tải. Giữ nguyên tệp cũ; không có khả năng thu hồi bản cũ đã lưu ở nơi khác. Không mở khóa kho đang dùng bằng Recovery Key này.
+- Kiểm tra dấu vân tay tệp: SHA-256 của đúng byte tệp, đối chiếu với mã đã lưu từ nguồn tin cậy. Không thay thế việc giải mã và xác minh tính toàn vẹn AES-GCM.
+- Khả năng bảo mật thiết bị: kiểm tra API WebAuthn, platform authenticator và PRF được trình duyệt công bố, không đăng ký khóa hoặc yêu cầu Face ID. Argon2id mới thử trong lab Python; PWA vẫn dùng PBKDF2 cho bản sao.
+- Thử bằng dữ liệu mẫu, giữ bản sao tách riêng. Không tự hạ cấp nếu đã ghi dữ liệu mới. Không cần mua dịch vụ.
