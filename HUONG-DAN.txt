@@ -1,8 +1,9 @@
-FINANCE PRO V7.0 RC4 — DEVICE STORAGE READINESS (release candidate, chưa Stable)
-1. Sao lưu mã hóa và lưu riêng bản máy chủ. Kiểm tra giải mã bản sao ở chế độ chỉ xác minh.
-2. Tải toàn bộ 28 file website trong một commit lên đường dẫn Pages hiện tại. Không đổi origin hay xóa dữ liệu.
-3. Sau khi Pages triển khai, đóng toàn bộ cửa sổ Finance Pro và mở lại khi có mạng. Kiểm tra FINANCE PRO · 7.0 RC4.
-4. Cài đặt > Engineering Center: Kiểm tra bộ phát hành (26/26); Diễn tập khôi phục mẫu (5/5); Diễn tập lưu trữ IndexedDB (5/5).
-5. Bài IndexedDB chỉ ghi bản mã mẫu vào DB tên ngẫu nhiên riêng rồi dọn. Không đọc kho thật, không gửi mạng, không kiểm chứng khôi phục thật hay lưu qua khởi động lại iOS. Nếu dọn thất bại, có thể còn DB mẫu không có khóa; không xóa dữ liệu website.
-6. Đối chiếu số dư và giao dịch cũ; kiểm tra offline và đồng bộ bình thường. Nếu lỗi, giữ bản sao, dừng nhập mới và mở khi có mạng. Không ép ghi đè, không gỡ app hoặc xóa Safari.
-7. Không cần cập nhật Cloudflare, không có dịch vụ trả phí mới. Safari, Cloudflare thực tế và kiểm toán độc lập chưa được kiểm chứng.
+FINANCE PRO V7.0 RC4 UI1 — PRIVATE BANKING (ứng viên phát hành, chưa Stable)
+1. Sao lưu mã hóa cục bộ và lưu riêng bản máy chủ, kiểm tra giải mã ở chế độ chỉ xác minh.
+2. Giải nén và tải toàn bộ 28 file website lên GitHub Pages hiện tại trong cùng một commit. Không đổi tên miền, không xóa dữ liệu.
+3. Sau khi Pages triển khai, đóng toàn bộ cửa sổ Finance Pro rồi mở lại khi có mạng. Nếu còn bản cũ, đóng và mở lại lần nữa. Kiểm tra FINANCE PRO · 7.0 RC4 UI1.
+4. Cài đặt > Engineering Center: kiểm tra bộ phát hành 26/26; diễn tập khôi phục và IndexedDB 5/5 (dữ liệu mẫu).
+5. Cài đặt > Ultimate themes > Cyber Elite (hoặc Cyber Dark), chọn chế độ tối để xem phối màu mới. Các chủ đề khác được giữ nguyên. Nút con mắt ở header dùng để che số dư, không mã hóa thêm dữ liệu.
+6. Hiệu ứng chuyển tab 180 ms, bottom sheet 210 ms, phản hồi nút 130 ms. Tôn trọng Reduce Motion của iOS.
+7. Đối chiếu dữ liệu cũ, kiểm tra offline, đồng bộ. Không xóa app/Safari, không ghi đè nếu có xung đột. Không cần đổi mật khẩu, CMD, Cloudflare hoặc dịch vụ trả phí.
+8. Mã nghiệp vụ và định dạng kho giữ nguyên. Chỉ đổi CSS, icon giao diện, nhãn phát hành và tham chiếu tài nguyên; cache và manifest được cập nhật. Chưa kiểm thử Safari thật hoặc kiểm toán độc lập.
