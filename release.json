@@ -1,0 +1,109 @@
+{
+  "version": "7.0-rc1",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "c9814233f3db84c9a6dea3ff8ef51f9532aa6f6e5ddab42d589bc01b25a82c13"
+    },
+    {
+      "path": "style.css?v=740",
+      "sha256": "14520632359db6bde11eac37268af27fd1ce25b17379f8680db89a86d3280e85"
+    },
+    {
+      "path": "app.js?v=740",
+      "sha256": "cc8d6dd1ab5f93ce9002b5882ed8cf630030e703b2b4a8b1e681cacce1cca343"
+    },
+    {
+      "path": "rc-core.js?v=740",
+      "sha256": "e0333d40fc5f3004c691b2cf57e14ee1838d3adaff6ef54090f3c2bfb48e3a0d"
+    },
+    {
+      "path": "rc-pre.js?v=740",
+      "sha256": "cd2c585c681c65cad54ba7d464e4b24dd9a69981396dab502a4b2204b7b3a43c"
+    },
+    {
+      "path": "v7b3-pre.js?v=740",
+      "sha256": "ae674fb90a30ffa997cd83182e0aed7f6ce4a864c05897600c8fedef0af1b1de"
+    },
+    {
+      "path": "v7b2-core.js?v=740",
+      "sha256": "83302d1a1a746becb3ca792292675b4f320e7187974b307679564d60005fc16f"
+    },
+    {
+      "path": "v7b2-pre.js?v=740",
+      "sha256": "bc2032aa5b1883f9de00924ed0057c9477f714f3a43a8a4d815306859809acd0"
+    },
+    {
+      "path": "v7b-core.js?v=740",
+      "sha256": "f89ec19bd4a89e027bc5d82fbec5838a4afaba7bf7d1bf4ac45bc90a26fea849"
+    },
+    {
+      "path": "v7b-pre.js?v=740",
+      "sha256": "11e05957070a95b74bf865c39235e9478c6e2d6d30208d39032a2fd9a7973e51"
+    },
+    {
+      "path": "v70-core.js?v=740",
+      "sha256": "3e8a61a5b10414a2e7da60ca2e845adf22adf56e64ddee81bf04d3926ca869e2"
+    },
+    {
+      "path": "v70-pre.js?v=740",
+      "sha256": "498580a02d61b7a3a0f6a84440b3d24d0f2ed1218f81c762a36cb0fdd645c708"
+    },
+    {
+      "path": "v60-core.js?v=740",
+      "sha256": "6429b8669ca6d4b6221209519731e6e1f86218c66f5231671a7f2baa04d7ae23"
+    },
+    {
+      "path": "v60-pre.js?v=740",
+      "sha256": "f7683dfb11f792be44b3654a7dc655efea6c084dbdcc4126f325ebd916dd52cf"
+    },
+    {
+      "path": "report60-worker.js?v=740",
+      "sha256": "22901a7d823a2fc3d15d370e34dd2f239f2da33f8114caf07d0e749dc844eec1"
+    },
+    {
+      "path": "v51-pre.js?v=740",
+      "sha256": "9b91e6a80cbdabfd39a7d88363c76beab8860d322943712be5f048c3f20b2e1d"
+    },
+    {
+      "path": "v50-pre.js?v=740",
+      "sha256": "6518be2596ca521d81d1f03dea7495fea39a5e8fe1e46adff782f829f673f101"
+    },
+    {
+      "path": "v3-pre.js?v=740",
+      "sha256": "36a7cc333eb4041afb9e83087aab6d297b3446c96ae9bf918a2b6583a68ed579"
+    },
+    {
+      "path": "v4-pre.js?v=740",
+      "sha256": "c737c408686c85becd8ccb66b2f4b3bb6a443d54c67efc717ce9037b6675e054"
+    },
+    {
+      "path": "v42-pre.js?v=740",
+      "sha256": "922c01963c53a7fe0af1d5e9a948b70e8834ff2d5a9a9b39362019b4b4a25bae"
+    },
+    {
+      "path": "v43-pre.js?v=740",
+      "sha256": "599e26c0ee9ec112afcc10706eec1b1633ebab67f43cb8d9207f88fadd5cf001"
+    },
+    {
+      "path": "manifest.webmanifest?v=740",
+      "sha256": "ea479d54580586d6c1da8c94be58f05c639a15fbea33d25b0d2b1f3ec2794814"
+    },
+    {
+      "path": "apple-touch-icon-finance.png",
+      "sha256": "1a5b55ef2d98c6a7d543707445a68e04ad257dc0f2e8a51b532eb24e6f867bc7"
+    },
+    {
+      "path": "icon-192.png?v=740",
+      "sha256": "9276c0a23ed8a41a1d78484130f07c5d247c386d48f68d5afdb00faeb89a25f8"
+    },
+    {
+      "path": "icon-512.png?v=740",
+      "sha256": "e58603dcf5f3a0e99c732cf38d92ef65eeb4fd8b5666673f5b54e336d94fe31f"
+    },
+    {
+      "path": "icon-192.png",
+      "sha256": "9276c0a23ed8a41a1d78484130f07c5d247c386d48f68d5afdb00faeb89a25f8"
+    }
+  ]
+}
