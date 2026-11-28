@@ -1,26 +1,19 @@
-FINANCE PRO V6.0 – ULTIMATE SECURITY EDITION (PREVIEW 1)
-Nền tảng: V5.1 Web + Security UI. 18 file website.
+FINANCE PRO 7.0 — SOVEREIGN ALPHA 1 (bản thử nghiệm)
 
-CÀI ĐẶT AN TOÀN
-1. Trên iPhone V5.1, mở kho, xuất bản sao mã hóa cục bộ và bản máy chủ .json vào Tệp/iCloud; kiểm tra giải mã, số lượng giao dịch, số dư và ảnh. Giữ mật khẩu của từng bản. Không đưa bản sao hoặc khóa lên GitHub.
-2. Tải 18 file trong ZIP lên đúng repository/thư mục GitHub Pages cũ. Không đổi URL, không xóa app hoặc dữ liệu Safari. Không cần CMD, SQL hoặc Cloudflare.
-3. Chờ Pages deploy thành công; mở lại khi có mạng. Kiểm tra FINANCE PRO · 6.0, mở kho bằng mật khẩu hiện tại và đối chiếu dữ liệu. Nếu sai, dừng đồng bộ, không ghi đè máy chủ. Không tự hạ cấp sau khi đã ghi bằng V6.
-4. Vào Cài đặt → Ultimate themes → Cyber Elite hoặc OLED Black; nếu muốn Cyber Elite tối, chọn chế độ tối trong nhóm sáng/tối. Có thể giữ màu cũ. Icon màn hình chính iOS có thể vẫn dùng bộ nhớ đệm: không gỡ app để đổi icon trước khi sao lưu.
-5. Cài đặt → Security Center: kiểm tra dữ liệu, trung tâm khôi phục. Tùy chọn khóa khi rời app mặc định TẮT. Thử trên dữ liệu mẫu trước; iOS có thể đình chỉ JavaScript ngay lập tức, không đảm bảo ảnh chụp app switcher được ẩn.
-6. Cài đặt → Ngoại tuyến & tình trạng hệ thống → Kiểm tra ngoại tuyến. Sau khi báo đủ tài nguyên V6.0, thử bật chế độ máy bay + tắt Wi-Fi, đóng/mở app, mở kho, ghi giao dịch mẫu, chờ lưu mã hóa, đóng/mở lại. Có mạng thì bật đồng bộ trong phiên và kiểm tra trạng thái sao lưu. Xóa mẫu sau khi thử.
-7. Đổi mật khẩu kho là chức năng thử nghiệm; CHƯA nên dùng trên kho dữ liệu thật cho đến khi đã thử trên kho mẫu và xác nhận khôi phục được bản sao. Mật khẩu kho mới không đổi mật khẩu sao lưu đám mây hoặc mật khẩu của các bản cũ. Nếu quên mật khẩu kho, PIN/Passkey không thể giải mã.
+CẬP NHẬT WEBSITE
+1. Trong V6, mở kho, xuất bản sao mã hóa cục bộ và bản máy chủ. Kiểm tra giải mã, giữ riêng mật khẩu. Không đưa các tệp sao lưu hoặc khóa lên GitHub.
+2. Tải lên tất cả 20 tệp trong ZIP website, vào đúng thư mục GitHub Pages cũ. Không thay hostname, không xóa dữ liệu trình duyệt hoặc gỡ PWA. Chờ Pages báo thành công, đóng/mở lại khi có mạng.
+3. Kiểm tra phiên bản 7.0, mở kho bằng mật khẩu cũ, kiểm tra giao dịch/số dư/ảnh/định kỳ. Không nhập lại khóa máy chủ nếu cấu hình vẫn còn. Không cần CMD, R2 mới hay cập nhật Worker. Không bật dịch vụ trả phí.
+4. Thử dữ liệu mẫu, kiểm tra offline trong Cài đặt, tắt cả Wi-Fi và dữ liệu di động rồi đóng/mở lại. Thử ghi giao dịch mẫu, kiểm tra lưu, kết nối lại và bật đồng bộ trong phiên. Chỉ xóa giao dịch mẫu khi đã kiểm tra.
+5. Nếu đồng bộ báo chưa xác minh bản máy chủ sau khi ghi, bản ghi có thể đã được máy chủ chấp nhận. Không tải đè tiếp. Lưu hai bản riêng, kiểm tra phiên bản và đối chiếu.
 
-CÔNG CỤ MỚI
-- Ultimate themes: 6 màu cũ được giữ + OLED Black, Titanium, Arctic Blue.
-- Dashboard: 3 khối tùy chọn. Thẻ số dư luôn nằm gần đầu trang.
-- Report Studio: chọn ngày bắt đầu/kết thúc, thu/chi, nhóm chi theo danh mục cha, loại chuyển ví khỏi thu/chi. Web Worker có fallback cục bộ; PDF/Excel cũ vẫn xuất theo kỳ báo cáo cũ.
-- Nhập CSV: UTF-8, dấu phẩy, dòng đầu date,type,amount,note,category. Ví dụ 2026-12-01,expense,25000,An sang,food. Loại income/expense, số tiền VNĐ nguyên dương, mã danh mục đang tồn tại. Chọn ví, xem trước, xác nhận. Bỏ qua dòng giống hệt (có thể là giao dịch thật giống nhau; kiểm tra trước khi nhập). Không tự nhận dạng mọi định dạng ngân hàng.
-- Nhật ký giao dịch: 150 thay đổi mới nhất qua commit, không phải lịch sử chống sửa hay lịch sử đầy đủ khi khôi phục bản sao.
-- PIN: tăng độ trễ từ lần sai thứ 5 trong phiên JS; không phải giới hạn phía máy chủ, có thể bị đặt lại khi tải lại trang.
-- Phân trang 60 giao dịch, không phải virtual scrolling.
+SOVEREIGN RECOVERY (tùy chọn)
+Cài đặt > Sovereign Recovery > Tạo bản sao Sovereign. Tạo mật khẩu bản sao >=12 ký tự và lưu Recovery Key ở nơi riêng. Không gửi khóa cùng tệp, không đăng GitHub. Tệp mới có giới hạn 20 MiB dữ liệu gốc, dùng AES-256-GCM, PBKDF2-SHA256 600.000 vòng, DEK ngẫu nhiên, gzip tùy hỗ trợ. Không dùng Argon2id. Bản sao tự kiểm tra cả hai cách mở trước khi xuất.
+Kiểm tra / chuyển bản sao: chọn tệp V7 và mở bằng mật khẩu hoặc Recovery Key; chỉ xác minh hoặc tạo tệp mới. Đổi mật khẩu bản sao là rewrap DEK, không thu hồi khóa/bản cũ. Chuyển bản tương thích V6 tạo tệp mã hóa cũ; dùng công cụ Khôi phục mã hóa cũ nếu thực sự muốn nhập. Luôn sao lưu dữ liệu hiện tại trước khi khôi phục. Không tự ghi vào kho.
+Recovery Key chỉ mở bản sao V7 tương ứng. Không mở kho V4 cũ, D1 hay các bản sao khác. Nếu mất cả mật khẩu bản sao lẫn recovery key thì không có cơ chế giải mã thay thế. Giữ bản V6 đã kiểm chứng. Không lưu bản sao chưa mã hóa trên repository.
 
-GIỚI HẠN / KHÔNG TRIỂN KHAI
-- Không thay đổi Worker/D1 hoặc R2, không kích hoạt dịch vụ trả phí. Vẫn đồng bộ bản chụp D1 (1,8 MB), R2 tùy chọn như V5.0. Không có thu hồi phiên máy chủ, đồng bộ từng giao dịch, sao lưu R2 tự động, cách ly hostname, rollback tự động hoặc kiểm toán OWASP hoàn chỉnh.
-- Không thay đổi định dạng kho V4 và khóa dữ liệu cũ. Không lưu mật khẩu giải mã dạng thuần để tiện đồng bộ. Dữ liệu cục bộ có thể mất do trình duyệt xóa bộ nhớ; cần sao lưu riêng.
-- Kiểm thử Node WebCrypto thật, IDB/API/SW giả lập, Chromium 430×932 với lưu trữ giả lập. Chưa kiểm thử Safari, IndexedDB thật, API Cloudflare thật, Web Worker thật hoặc chạy offline thực tế. Không dùng tính năng mới có tác động lớn trên dữ liệu thật trước khi kiểm tra.
-- Không chứng nhận bảo mật, không đảm bảo lưu vĩnh viễn. Hostname GitHub Pages chung với TimeFlow chưa cách ly hoàn toàn. Không lưu mật khẩu ngân hàng, số giấy tờ, thông tin thẻ.
+SCENARIO STUDIO
+Báo cáo > Scenario Studio > Mở. Dự báo 30,90,180,365 ngày từ giao dịch đã ghi và kế hoạch tương lai, thêm/bớt số tiền giả định hằng ngày; không tự ghi tiền hoặc dự đoán hóa đơn chưa nhập. Tránh nhập kế hoạch trùng giao dịch đã ghi.
+
+GIỚI HẠN
+V7 Alpha giữ kho mã hóa, định dạng dữ liệu, mã máy chủ cũ; chưa chuyển sang Argon2id, Passkey PRF, R2 tự động, per-transaction sync, revocation, hostname riêng hay TypeScript/Vite. CSP cũ còn connect-src HTTPS rộng. Chưa kiểm toán ASVS hay thử Safari thật. Recovery Key chỉ dùng cho tệp sao lưu mới. Không coi bản alpha là dịch vụ tài chính đã kiểm toán.
