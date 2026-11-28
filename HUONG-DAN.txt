@@ -1,27 +1,9 @@
-FINANCE PRO 7.0 — SOVEREIGN ALPHA 2 (bản thử nghiệm)
-
-CẬP NHẬT WEBSITE
-1. Trong V6, mở kho, xuất bản sao mã hóa cục bộ và bản máy chủ. Kiểm tra giải mã, giữ riêng mật khẩu. Không đưa các tệp sao lưu hoặc khóa lên GitHub.
-2. Tải lên tất cả 20 tệp trong ZIP website, vào đúng thư mục GitHub Pages cũ. Không thay hostname, không xóa dữ liệu trình duyệt hoặc gỡ PWA. Chờ Pages báo thành công, đóng/mở lại khi có mạng.
-3. Kiểm tra phiên bản 7.0, mở kho bằng mật khẩu cũ, kiểm tra giao dịch/số dư/ảnh/định kỳ. Không nhập lại khóa máy chủ nếu cấu hình vẫn còn. Không cần CMD, R2 mới hay cập nhật Worker. Không bật dịch vụ trả phí.
-4. Thử dữ liệu mẫu, kiểm tra offline trong Cài đặt, tắt cả Wi-Fi và dữ liệu di động rồi đóng/mở lại. Thử ghi giao dịch mẫu, kiểm tra lưu, kết nối lại và bật đồng bộ trong phiên. Chỉ xóa giao dịch mẫu khi đã kiểm tra.
-5. Nếu đồng bộ báo chưa xác minh bản máy chủ sau khi ghi, bản ghi có thể đã được máy chủ chấp nhận. Không tải đè tiếp. Lưu hai bản riêng, kiểm tra phiên bản và đối chiếu.
-
-SOVEREIGN RECOVERY (tùy chọn)
-Cài đặt > Sovereign Recovery > Tạo bản sao Sovereign. Tạo mật khẩu bản sao >=12 ký tự và lưu Recovery Key ở nơi riêng. Không gửi khóa cùng tệp, không đăng GitHub. Tệp mới có giới hạn 20 MiB dữ liệu gốc, dùng AES-256-GCM, PBKDF2-SHA256 600.000 vòng, DEK ngẫu nhiên, gzip tùy hỗ trợ. Không dùng Argon2id. Bản sao tự kiểm tra cả hai cách mở trước khi xuất.
-Kiểm tra / chuyển bản sao: chọn tệp V7 và mở bằng mật khẩu hoặc Recovery Key; chỉ xác minh hoặc tạo tệp mới. Đổi mật khẩu bản sao là rewrap DEK, không thu hồi khóa/bản cũ. Chuyển bản tương thích V6 tạo tệp mã hóa cũ; dùng công cụ Khôi phục mã hóa cũ nếu thực sự muốn nhập. Luôn sao lưu dữ liệu hiện tại trước khi khôi phục. Không tự ghi vào kho.
-Recovery Key chỉ mở bản sao V7 tương ứng. Không mở kho V4 cũ, D1 hay các bản sao khác. Nếu mất cả mật khẩu bản sao lẫn recovery key thì không có cơ chế giải mã thay thế. Giữ bản V6 đã kiểm chứng. Không lưu bản sao chưa mã hóa trên repository.
-
-SCENARIO STUDIO
-Báo cáo > Scenario Studio > Mở. Dự báo 30,90,180,365 ngày từ giao dịch đã ghi và kế hoạch tương lai, thêm/bớt số tiền giả định hằng ngày; không tự ghi tiền hoặc dự đoán hóa đơn chưa nhập. Tránh nhập kế hoạch trùng giao dịch đã ghi.
-
-GIỚI HẠN
-V7 Alpha giữ kho mã hóa, định dạng dữ liệu, mã máy chủ cũ; chưa chuyển sang Argon2id, Passkey PRF, R2 tự động, per-transaction sync, revocation, hostname riêng hay TypeScript/Vite. CSP cũ còn connect-src HTTPS rộng. Chưa kiểm toán ASVS hay thử Safari thật. Recovery Key chỉ dùng cho tệp sao lưu mới. Không coi bản alpha là dịch vụ tài chính đã kiểm toán.
-
-
-ALPHA 2 — QUẢN LÝ KHÓA BẢN SAO
-- Từ Alpha 1 có thể cập nhật trực tiếp toàn bộ 20 file. Không thay đổi kho cục bộ, Cloudflare hoặc token. Sao lưu V7 hiện tại trước. Kiểm tra nhãn FINANCE PRO · 7.0 A2.
-- Cài đặt > Sovereign Recovery > Xoay toàn bộ khóa bản sao. Chọn tệp V7 đã sao lưu, nhập mật khẩu hoặc Recovery Key cũ; đặt mật khẩu mới khác mật khẩu cũ và lưu riêng Recovery Key mới. Tệp xuất mới được mã hóa bằng DEK mới, xác minh cả hai cách mở trước khi tải. Giữ nguyên tệp cũ; không có khả năng thu hồi bản cũ đã lưu ở nơi khác. Không mở khóa kho đang dùng bằng Recovery Key này.
-- Kiểm tra dấu vân tay tệp: SHA-256 của đúng byte tệp, đối chiếu với mã đã lưu từ nguồn tin cậy. Không thay thế việc giải mã và xác minh tính toàn vẹn AES-GCM.
-- Khả năng bảo mật thiết bị: kiểm tra API WebAuthn, platform authenticator và PRF được trình duyệt công bố, không đăng ký khóa hoặc yêu cầu Face ID. Argon2id mới thử trong lab Python; PWA vẫn dùng PBKDF2 cho bản sao.
-- Thử bằng dữ liệu mẫu, giữ bản sao tách riêng. Không tự hạ cấp nếu đã ghi dữ liệu mới. Không cần mua dịch vụ.
+FINANCE PRO V7.0 BETA PREVIEW 1 — SOVEREIGN SYNC
+Bản thử nghiệm kế thừa Alpha 2, không đổi định dạng kho và không cập nhật Worker/D1.
+1. Sao lưu mã hóa trên iPhone và lưu riêng bản máy chủ; kiểm tra giải mã. Giữ bản Alpha 2 riêng.
+2. Giải nén ZIP website; tải toàn bộ 22 file lên đúng thư mục GitHub Pages đang chạy, Commit changes. Không tải QA, file sao lưu, token hoặc mật khẩu lên GitHub.
+3. Khi triển khai xong, đóng/mở app có Internet. Kiểm tra FINANCE PRO · 7.0 B1, mở kho cũ, kiểm tra số dư và giao dịch. Không xóa ứng dụng/Safari.
+4. Kiểm tra ngoại tuyến trong Cài đặt rồi thử chế độ máy bay bằng dữ liệu mẫu.
+5. Cài đặt > Sovereign Sync > Đối chiếu thay đổi từng giao dịch. Chỉ dùng nếu cần đối chiếu; sao lưu hai bản trước. Đồng bộ tự động được tạm dừng. Nhập mật khẩu mã hóa đám mây, không phải token. Bản gốc phải khớp revision và hash; nếu thiếu lịch sử, dừng. Xem trước, chọn từng khoản đơn giản và xác nhận. Không tự áp dụng xóa hay giao dịch có liên kết. Không POST lên server. Sau khi kiểm tra số dư, toàn bộ dữ liệu và các khác biệt chưa giải quyết, có thể dùng tải bản mã hóa lên thủ công nếu thật sự muốn thay bản máy chủ; không thay nếu chưa rõ. Bật lại đồng bộ khi đã xử lý hết xung đột.
+6. D1 vẫn đồng bộ theo bản chụp; R2, quản lý thiết bị, thu hồi phiên và hostname riêng chưa triển khai. Không cần CMD hay khóa mới. Không có chi phí dịch vụ mới được kích hoạt.
+Kiểm thử Node và Chromium dùng dữ liệu mẫu, API/IDB/SW giả lập. Chưa thử Safari hoặc máy chủ thật. Không tự hạ cấp sau khi ghi dữ liệu mới; dùng bản sao phù hợp và quy trình khôi phục đã kiểm tra.
