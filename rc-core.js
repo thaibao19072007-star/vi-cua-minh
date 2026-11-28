@@ -2,8 +2,8 @@
 /** Read-only release integrity diagnostics. Does not access financial data. */
 var FP7RC;
 (function (FP7RC) {
-    FP7RC.version = '7.0-rc4-ui1';
-    FP7RC.cacheName = 'vi-cua-minh-v7-744-sovereign-offline';
+    FP7RC.version = '7.0-rc4-ui2';
+    FP7RC.cacheName = 'vi-cua-minh-v7-745-sovereign-offline';
     function parseManifest(raw) {
         if (!raw || typeof raw !== 'object')
             throw Error('Invalid release manifest');
@@ -15,7 +15,7 @@ var FP7RC;
             if (!value || typeof value !== 'object')
                 throw Error('Invalid release entry');
             const e = value;
-            if (typeof e.path !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,100}\.(?:js|css|html|png|webmanifest)(?:\?v=744)?$/.test(e.path) || e.path.includes('..') || seen.has(e.path) || typeof e.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(e.sha256))
+            if (typeof e.path !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,100}\.(?:js|css|html|png|webmanifest)(?:\?v=745)?$/.test(e.path) || e.path.includes('..') || seen.has(e.path) || typeof e.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(e.sha256))
                 throw Error('Invalid release entry');
             seen.add(e.path);
             return { path: e.path, sha256: e.sha256 };
@@ -46,7 +46,7 @@ var FP7RC;
             throw Error('Release cache unavailable');
         const cache = await storage.open(FP7RC.cacheName);
         const url = (path) => new URL(path, base).href;
-        const manifest = await cache.match(url('release.json?v=744'));
+        const manifest = await cache.match(url('release.json?v=745'));
         if (!manifest)
             throw Error('Release manifest missing');
         return verify(await manifest.json(), async (path) => {

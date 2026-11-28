@@ -2,8 +2,8 @@
 function install7RC(){
  let storageRunning=false, uiLastView=null;
  const previous=settingsV3, previousRender=render;
- settingsV3=()=>settingsPanel41('engineering7rc','Engineering Center','RC4 UI1 · kiểm tra phát hành và khôi phục',card(`<div class="stack">${B('Kiểm tra bộ phát hành','releaseCheck7rc')}${B('Diễn tập khôi phục mẫu','recoveryDrill7rc')}${B('Diễn tập lưu trữ IndexedDB','storageDrill7rc')}</div>`+muted('Kiểm tra cache và mật mã với dữ liệu mẫu. Không đọc giao dịch thật hoặc ghi đè kho.')))+previous();
- render=()=>{previousRender();if(!locked&&!locking4){document.querySelector('.eyebrow').textContent='FINANCE PRO · 7.0 RC4 UI1';document.querySelector('.security-edition').textContent='PRIVATE BANKING · UI 01';const privacy=document.querySelector('header [data-act=privacy]');privacy.setAttribute('aria-pressed',String(!!data.pro.hide));privacy.setAttribute('aria-label',data.pro.hide?'Hiện số dư':'Ẩn số dư');const main=$('main');if(uiLastView!==view){uiLastView=view;if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&main.animate)main.animate([{opacity:.76,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:180,easing:'ease-out'})}}};
+ settingsV3=()=>settingsPanel41('engineering7rc','Engineering Center','RC4 UI2 · kiểm tra phát hành và khôi phục',card(`<div class="stack">${B('Kiểm tra bộ phát hành','releaseCheck7rc')}${B('Diễn tập khôi phục mẫu','recoveryDrill7rc')}${B('Diễn tập lưu trữ IndexedDB','storageDrill7rc')}</div>`+muted('Kiểm tra cache và mật mã với dữ liệu mẫu. Không đọc giao dịch thật hoặc ghi đè kho.')))+previous();
+ render=()=>{previousRender();if(!locked&&!locking4){document.querySelector('.eyebrow').textContent='FINANCE PRO · 7.0 RC4 UI2';document.querySelector('.security-edition').textContent='AURORA BANKING · UI 02';const privacy=document.querySelector('header [data-act=privacy]');privacy.setAttribute('aria-pressed',String(!!data.pro.hide));privacy.setAttribute('aria-label',data.pro.hide?'Hiện số dư':'Ẩn số dư');const main=$('main');if(view==='home'){for(const h of main.querySelectorAll('h2'))if(h.textContent.trim()==='Report Studio')h.closest('.card')?.classList.add('aurora-report')}if(uiLastView!==view){uiLastView=view;if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&main.animate)main.animate([{opacity:.76,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:180,easing:'ease-out'})}}};
  actions.storageDrill7rc=async()=>{
    if(locked||locking4||storageRunning)return;
    storageRunning=true;
@@ -32,7 +32,7 @@ function install7RC(){
  };
  actions.releaseCheck7rc=async()=>{
    if(locked||locking4)return;
-   modal('Engineering Center',card('<h3>Phiên bản 7.0 RC4 UI1</h3><p id="releaseUpdate7rc" role="status">Đang kiểm tra trạng thái cập nhật…</p><p id="releaseCheck7rc" role="status">Đang kiểm tra…</p>'+muted('So sánh SHA-256 của tài nguyên cache với manifest của cùng bản phát hành. Không phải chữ ký số, không chứng minh nguồn phát hành đáng tin cậy.')),()=>true);
+   modal('Engineering Center',card('<h3>Phiên bản 7.0 RC4 UI2</h3><p id="releaseUpdate7rc" role="status">Đang kiểm tra trạng thái cập nhật…</p><p id="releaseCheck7rc" role="status">Đang kiểm tra…</p>'+muted('So sánh SHA-256 của tài nguyên cache với manifest của cùng bản phát hành. Không phải chữ ký số, không chứng minh nguồn phát hành đáng tin cậy.')),()=>true);
    const el=$('releaseCheck7rc'), update=$('releaseUpdate7rc');
    try{const reg=await navigator.serviceWorker?.getRegistration();if(update.isConnected)update.textContent=reg?.waiting?'Có bản cập nhật chờ. Đóng toàn bộ cửa sổ Finance Pro rồi mở lại khi có mạng.':reg?.installing?'Đang tải và xác minh bản cập nhật.':'Không thấy bản cập nhật chờ (không xác nhận máy chủ đã mới nhất).';}catch{if(update.isConnected)update.textContent='Không đọc được trạng thái cập nhật.';}
    try{
@@ -42,6 +42,6 @@ function install7RC(){
      const r=await FP7RC.checkCache(caches,new URL('./',base).href);
      if(!el.isConnected||locked||locking4)return;
      el.textContent=`${r.good}/${r.total} tài nguyên khớp · ${r.missing.length} thiếu · ${r.mismatched.length} khác. `+(r.good===r.total?'Cache khớp manifest.':'Mở lại khi có mạng và kiểm tra phiên bản.');
-   }catch{if(el.isConnected&&!locked&&!locking4)el.textContent='Chưa xác minh được cache RC4 UI1. Mở lại ứng dụng khi có mạng. Không có dữ liệu nào bị thay đổi.';}
+   }catch{if(el.isConnected&&!locked&&!locking4)el.textContent='Chưa xác minh được cache RC4 UI2. Mở lại ứng dụng khi có mạng. Không có dữ liệu nào bị thay đổi.';}
  };
 }
