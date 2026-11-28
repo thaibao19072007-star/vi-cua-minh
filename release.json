@@ -1,104 +1,104 @@
 {
-  "version": "7.0-rc3",
+  "version": "7.0-rc4",
   "files": [
     {
       "path": "index.html",
-      "sha256": "c6a2af9453a18ccb21b3f208f863798b055099dd7d4a062bb271a7b19d5fa02c"
+      "sha256": "f92a781d2d7812de05f64d38b80bffcd794964c09db576a10f57ef2b5d322a23"
     },
     {
-      "path": "style.css?v=742",
+      "path": "style.css?v=743",
       "sha256": "14520632359db6bde11eac37268af27fd1ce25b17379f8680db89a86d3280e85"
     },
     {
-      "path": "app.js?v=742",
+      "path": "app.js?v=743",
       "sha256": "cc8d6dd1ab5f93ce9002b5882ed8cf630030e703b2b4a8b1e681cacce1cca343"
     },
     {
-      "path": "rc-core.js?v=742",
-      "sha256": "00d7d92353b59ad95d3d6797d45e0c5ccd394228fe533b647ab0a0e7902b327b"
+      "path": "rc-core.js?v=743",
+      "sha256": "c2b805e854a0e247d98ddb51e9ab3897fea3cd907fcd597be122d4e6d1c49acd"
     },
     {
-      "path": "rc-pre.js?v=742",
-      "sha256": "b6e8ca9a0bffffbd8bebe6e76becd4edd8221aa43f23420255502d608e9a2997"
+      "path": "rc-pre.js?v=743",
+      "sha256": "5974b32666a0029c678d9d637745f589dee9b383a8e765cbe23e5461883e4b31"
     },
     {
-      "path": "v7b3-pre.js?v=742",
-      "sha256": "dee5503f43b75d2acd9290c4e1105d05c0c064f4338619d88cd3a0467ef73c5a"
+      "path": "v7b3-pre.js?v=743",
+      "sha256": "03c4f71b1c1cee30e3adb5cbddf0f587b308181a260d61b5f99ebf3e4b1c620d"
     },
     {
-      "path": "v7b2-core.js?v=742",
+      "path": "v7b2-core.js?v=743",
       "sha256": "83302d1a1a746becb3ca792292675b4f320e7187974b307679564d60005fc16f"
     },
     {
-      "path": "v7b2-pre.js?v=742",
-      "sha256": "6713c7f265cf4959e6b9cf18f67d41e546d4e16d6f4bbf71555278f8a2dd4759"
+      "path": "v7b2-pre.js?v=743",
+      "sha256": "5530c41f1332dc2b732a21b3d1ee45a2babf4308059bce772ae337dfd7c53226"
     },
     {
-      "path": "v7b-core.js?v=742",
+      "path": "v7b-core.js?v=743",
       "sha256": "f89ec19bd4a89e027bc5d82fbec5838a4afaba7bf7d1bf4ac45bc90a26fea849"
     },
     {
-      "path": "v7b-pre.js?v=742",
-      "sha256": "8eb720116c5cfb44fd03d5d6c1083361d1e0aea506c5c58b08d1ada91909cc70"
+      "path": "v7b-pre.js?v=743",
+      "sha256": "82ecdd1ff4773e1f2ffc2fc226cd4cb82136d23bd17ed880b07c33260c8fb2c9"
     },
     {
-      "path": "v70-core.js?v=742",
+      "path": "v70-core.js?v=743",
       "sha256": "d23a3a62ccbf179f1d5ce663aa39b412b9487d4d0128f623508aab94997b7e9b"
     },
     {
-      "path": "v70-pre.js?v=742",
-      "sha256": "9bd056789eb76157b1f5c8e769dafe12f9ac07a959e3067e70787432577c0c42"
+      "path": "v70-pre.js?v=743",
+      "sha256": "5f90c32e689a8d7d96de07ab609dddc609836e4204484a46d5c097c742d3fc5c"
     },
     {
-      "path": "v60-core.js?v=742",
+      "path": "v60-core.js?v=743",
       "sha256": "6429b8669ca6d4b6221209519731e6e1f86218c66f5231671a7f2baa04d7ae23"
     },
     {
-      "path": "v60-pre.js?v=742",
-      "sha256": "d89bee4fb4b8ad23eca5192df1ad25408d20584de8a9144fe4be8e18ce8a36c9"
+      "path": "v60-pre.js?v=743",
+      "sha256": "f12a9e1563aed5c9a9852e0f7a149bf9cc8ce37d2ee7f1957f84ffe9f5906dd1"
     },
     {
-      "path": "report60-worker.js?v=742",
-      "sha256": "9c407fb061d8162446df59d7bb75314f4816e2df3c6927a41629a59a1ace7b44"
+      "path": "report60-worker.js?v=743",
+      "sha256": "af98701221042bad1f28497ab4ebc4a709b5c736bbb3e63ff3b947a535398f29"
     },
     {
-      "path": "v51-pre.js?v=742",
+      "path": "v51-pre.js?v=743",
       "sha256": "9b91e6a80cbdabfd39a7d88363c76beab8860d322943712be5f048c3f20b2e1d"
     },
     {
-      "path": "v50-pre.js?v=742",
+      "path": "v50-pre.js?v=743",
       "sha256": "6518be2596ca521d81d1f03dea7495fea39a5e8fe1e46adff782f829f673f101"
     },
     {
-      "path": "v3-pre.js?v=742",
-      "sha256": "2050f0ebce725e4be119d98cb6461b3e9bd592be9be099372aca0ad6b6639b10"
+      "path": "v3-pre.js?v=743",
+      "sha256": "4bee1274dd8f1e83ee2134b8393b2159cf8196377e50031032fb85b17c7be18f"
     },
     {
-      "path": "v4-pre.js?v=742",
-      "sha256": "763bcffd83561175c70ad8130d2c733e5b03ab899267427a1ec8c52ffc70fdf0"
+      "path": "v4-pre.js?v=743",
+      "sha256": "87825a97baa79522e90064017aa0cfc080c8572f57eb51d2eabcc9ed6d68310d"
     },
     {
-      "path": "v42-pre.js?v=742",
+      "path": "v42-pre.js?v=743",
       "sha256": "922c01963c53a7fe0af1d5e9a948b70e8834ff2d5a9a9b39362019b4b4a25bae"
     },
     {
-      "path": "v43-pre.js?v=742",
-      "sha256": "cb778bb21b54670a6ae098d463bd239a28bf0c3b478a0409f85c44f98ebc28e3"
+      "path": "v43-pre.js?v=743",
+      "sha256": "7f807586e739153064bd023233ca2744f2c111d8a647399e062c32f3130c6769"
     },
     {
-      "path": "manifest.webmanifest?v=742",
-      "sha256": "f73016f2d5c2e04a8ba49f168044ddcd2ca90b88c9e6bdf951713b06c004d8ab"
+      "path": "manifest.webmanifest?v=743",
+      "sha256": "bdd7c447815110a166203b5b209b3cb0836ab1d056368bab6f9b2db7d272775e"
     },
     {
       "path": "apple-touch-icon-finance.png",
       "sha256": "1a5b55ef2d98c6a7d543707445a68e04ad257dc0f2e8a51b532eb24e6f867bc7"
     },
     {
-      "path": "icon-192.png?v=742",
+      "path": "icon-192.png?v=743",
       "sha256": "9276c0a23ed8a41a1d78484130f07c5d247c386d48f68d5afdb00faeb89a25f8"
     },
     {
-      "path": "icon-512.png?v=742",
+      "path": "icon-512.png?v=743",
       "sha256": "e58603dcf5f3a0e99c732cf38d92ef65eeb4fd8b5666673f5b54e336d94fe31f"
     },
     {

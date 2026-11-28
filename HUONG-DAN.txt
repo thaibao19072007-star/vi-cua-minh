@@ -1,8 +1,8 @@
-FINANCE PRO V7.0 RC3 — VERIFIED RECOVERY (release candidate, chưa Stable)
-1. Giữ ZIP RC2 và sao lưu mã hóa iPhone + bản máy chủ riêng; xác minh khả năng giải mã bằng chức năng kiểm tra bản sao, không ghi đè kho. Không tải bản sao, khóa, token hoặc mật khẩu lên GitHub.
-2. Giải nén ZIP website; tải toàn bộ 28 file vào đúng thư mục GitHub Pages hiện tại trong một commit. Không đổi origin, scope, URL hoặc manifest ID. Không cần CMD hay cập nhật Worker Cloudflare.
-3. Đợi GitHub Pages triển khai thành công. Mở app có mạng để trình duyệt tìm bản mới; sau đó đóng tất cả cửa sổ/tab Finance Pro và mở lại. Có thể vẫn thấy RC2 khi bản mới còn chờ. Không xóa app hoặc Safari data.
-4. Kiểm tra FINANCE PRO · 7.0 RC3. Cài đặt > Engineering Center > Kiểm tra bộ phát hành. RC3 xác minh SHA-256 khi cài và khi đọc tài nguyên cache; chỉ phục hồi tệp thiếu hoặc sai nếu đúng mã băm. Chạy Diễn tập khôi phục mẫu (5 kiểm tra, không ghi kho thật). Chưa phải chữ ký số/kiểm toán. Không ghi đè dữ liệu tài chính.
-5. Kiểm tra giao dịch cũ, số dư, mở kho, offline và đồng bộ hiện tại. Chạy thử khôi phục trên dữ liệu mẫu, không nhập bản sao thử vào kho thật. Giữ nguyên vault, D1 snapshot, thông báo và các lab. Không kích hoạt R2/Cloud Lab; không nhập dữ liệu thật vào lab.
-6. Nếu thấy lỗi hoặc không xác minh được: dừng nhập mới, giữ bản sao, mở khi có mạng. Nếu vẫn lỗi, xem qa/RC3-DEVICE-CHECKLIST.md trong bộ Source. Không xóa kho hoặc cache để ép cập nhật. Không tự hạ cấp sau khi có dữ liệu mới. Giữ phiên bản đã triển khai bất biến; sửa tài nguyên phải phát hành với cache/version mới.
-7. Bộ Engineering Source riêng dành cho repo thử nghiệm, không upload toàn bộ lên GitHub Pages đang chạy. Không dịch vụ trả phí. Chưa kiểm thử Safari/Cloudflare thật hoặc kiểm toán độc lập. Kiểm thử Chromium loopback bị chính sách môi trường chặn; UI test sử dụng lưu trữ mô phỏng.
+FINANCE PRO V7.0 RC4 — DEVICE STORAGE READINESS (release candidate, chưa Stable)
+1. Sao lưu mã hóa và lưu riêng bản máy chủ. Kiểm tra giải mã bản sao ở chế độ chỉ xác minh.
+2. Tải toàn bộ 28 file website trong một commit lên đường dẫn Pages hiện tại. Không đổi origin hay xóa dữ liệu.
+3. Sau khi Pages triển khai, đóng toàn bộ cửa sổ Finance Pro và mở lại khi có mạng. Kiểm tra FINANCE PRO · 7.0 RC4.
+4. Cài đặt > Engineering Center: Kiểm tra bộ phát hành (26/26); Diễn tập khôi phục mẫu (5/5); Diễn tập lưu trữ IndexedDB (5/5).
+5. Bài IndexedDB chỉ ghi bản mã mẫu vào DB tên ngẫu nhiên riêng rồi dọn. Không đọc kho thật, không gửi mạng, không kiểm chứng khôi phục thật hay lưu qua khởi động lại iOS. Nếu dọn thất bại, có thể còn DB mẫu không có khóa; không xóa dữ liệu website.
+6. Đối chiếu số dư và giao dịch cũ; kiểm tra offline và đồng bộ bình thường. Nếu lỗi, giữ bản sao, dừng nhập mới và mở khi có mạng. Không ép ghi đè, không gỡ app hoặc xóa Safari.
+7. Không cần cập nhật Cloudflare, không có dịch vụ trả phí mới. Safari, Cloudflare thực tế và kiểm toán độc lập chưa được kiểm chứng.
