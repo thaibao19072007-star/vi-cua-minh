@@ -1,9 +1,11 @@
-FINANCE PRO V7.0 BETA PREVIEW 1 — SOVEREIGN SYNC
-Bản thử nghiệm kế thừa Alpha 2, không đổi định dạng kho và không cập nhật Worker/D1.
-1. Sao lưu mã hóa trên iPhone và lưu riêng bản máy chủ; kiểm tra giải mã. Giữ bản Alpha 2 riêng.
-2. Giải nén ZIP website; tải toàn bộ 22 file lên đúng thư mục GitHub Pages đang chạy, Commit changes. Không tải QA, file sao lưu, token hoặc mật khẩu lên GitHub.
-3. Khi triển khai xong, đóng/mở app có Internet. Kiểm tra FINANCE PRO · 7.0 B1, mở kho cũ, kiểm tra số dư và giao dịch. Không xóa ứng dụng/Safari.
+FINANCE PRO V7.0 BETA PREVIEW 2 — SOVEREIGN SYNC
+Bản thử nghiệm kế thừa Beta 1, không đổi định dạng kho và không cập nhật Worker/D1.
+1. Sao lưu mã hóa trên iPhone và lưu riêng bản máy chủ; kiểm tra giải mã. Giữ bản Beta 1 riêng.
+2. Giải nén ZIP website; tải toàn bộ 24 file lên đúng thư mục GitHub Pages đang chạy, Commit changes. Không tải QA, file sao lưu, token hoặc mật khẩu lên GitHub.
+3. Khi triển khai xong, đóng/mở app có Internet. Kiểm tra FINANCE PRO · 7.0 B2, mở kho cũ, kiểm tra số dư và giao dịch. Không xóa ứng dụng/Safari.
 4. Kiểm tra ngoại tuyến trong Cài đặt rồi thử chế độ máy bay bằng dữ liệu mẫu.
 5. Cài đặt > Sovereign Sync > Đối chiếu thay đổi từng giao dịch. Chỉ dùng nếu cần đối chiếu; sao lưu hai bản trước. Đồng bộ tự động được tạm dừng. Nhập mật khẩu mã hóa đám mây, không phải token. Bản gốc phải khớp revision và hash; nếu thiếu lịch sử, dừng. Xem trước, chọn từng khoản đơn giản và xác nhận. Không tự áp dụng xóa hay giao dịch có liên kết. Không POST lên server. Sau khi kiểm tra số dư, toàn bộ dữ liệu và các khác biệt chưa giải quyết, có thể dùng tải bản mã hóa lên thủ công nếu thật sự muốn thay bản máy chủ; không thay nếu chưa rõ. Bật lại đồng bộ khi đã xử lý hết xung đột.
 6. D1 vẫn đồng bộ theo bản chụp; R2, quản lý thiết bị, thu hồi phiên và hostname riêng chưa triển khai. Không cần CMD hay khóa mới. Không có chi phí dịch vụ mới được kích hoạt.
 Kiểm thử Node và Chromium dùng dữ liệu mẫu, API/IDB/SW giả lập. Chưa thử Safari hoặc máy chủ thật. Không tự hạ cấp sau khi ghi dữ liệu mới; dùng bản sao phù hợp và quy trình khôi phục đã kiểm tra.
+
+7. Cài đặt > Encrypted Sync Lab > Chạy thử giao thức mã hóa. Chỉ dùng dữ liệu mẫu. Đồng bộ thật không thay đổi; SQLite lab trong QA không triển khai lên Cloudflare. Không nhập dữ liệu hoặc khóa thật vào lab.
