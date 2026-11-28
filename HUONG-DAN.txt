@@ -1,33 +1,9 @@
-FINANCE PRO 4.3 — INTELLIGENT AUTOMATION & OFFLINE FIRST
-Bản nâng cấp từ V4.2; không cần cập nhật máy chủ V4.2.
+FINANCE PRO V5.0 – PREMIUM PERSONAL FINANCE (BẢN THỬ NGHIỆM)
 
-1. TRƯỚC KHI CẬP NHẬT
-- Trên iPhone mở kho bằng mật khẩu hiện tại, kiểm tra giao dịch, số dư, ảnh hóa đơn.
-- Cài đặt > Bảo mật & dữ liệu > Sao lưu mã hóa (.json); lưu vào Tệp/iCloud Drive.
-- Lưu riêng bản máy chủ nếu đã cấu hình đám mây. Kiểm tra giải mã bằng công cụ V4.2; không đăng các file sao lưu hoặc mật khẩu lên GitHub.
-- Chỉ giữ bản sao trên máy chủ khi biết chắc bản nào đầy đủ. Không dùng bản trống ghi đè bản có dữ liệu.
-
-2. CẬP NHẬT WEBSITE
-- Giải nén ZIP. Tải 13 file trong thư mục lên repo GitHub Pages vi-cua-minh hiện có (không tạo repo mới). Commit changes, kiểm tra Actions thành công.
-- Mở lại PWA iPhone khi có mạng. Kiểm tra FINANCE PRO · 4.3. Nếu vẫn hiện phiên bản cũ, đóng/mở lại khi có mạng sau khi kiểm tra Actions; không xóa website data, không gỡ app.
-- Giữ nguyên hostname, scope, tên IndexedDB, key LocalStorage, định dạng kho, ACCESS_TOKEN, passphrase và API hiện có.
-- Không cần CMD/Cloudflare nếu máy chủ V4.2 đã chạy. Giới hạn bản sao máy chủ vẫn khoảng 1,8 MB.
-
-3. THỜI GIAN VÀ TỰ ĐỘNG HÓA
-- App lấy ngày/tháng/năm từ đồng hồ địa phương của thiết bị khi khởi động, khi quay lại sau khi ngày thay đổi, và mỗi 30 giây khi hoạt động. Nút Hôm nay đưa về ngày hiện tại. Kỳ cũ vẫn xem được. Báo cáo hỗ trợ ngày/tuần/tháng/quý/năm.
-- Cài đặt > Thời gian & tự động hóa > Tùy chọn tự động hóa. Tạo ngân sách tháng mới và chuyển dư đều là tùy chọn, không ghi đè ngân sách tháng đã đặt. Chỉ lấy tháng liền trước; không tự điền tất cả tháng bỏ lỡ. Không cộng tiền vào ví. Mức ngân sách đề xuất dựa trên lịch sử, không phải dự đoán chắc chắn.
-- Giao dịch định kỳ tự ghi chỉ cho các mục bạn chọn; mỗi kỳ có ID ổn định, xử lý tối đa 120 kỳ/lần mở. Chỉ chọn khoản thực sự chắc chắn được thực hiện. Hóa đơn chưa thanh toán vẫn yêu cầu xác nhận. Không liên kết ngân hàng hay tự chuyển tiền.
-- Nhắc ghi chép và tổng kết tuần là nội dung trong ứng dụng khi mở app. Web Push nhắc thanh toán hiện có vẫn cần mạng và lịch đã đồng bộ.
-
-4. OFFLINE
-- Khi đang có mạng, Cài đặt > Ngoại tuyến & tình trạng hệ thống > Kiểm tra ngoại tuyến. Nếu chưa báo đủ tài nguyên V4.3, mở lại app khi có mạng.
-- Sau khi đã lưu đủ tài nguyên và có bản sao an toàn, kiểm thử bằng chế độ máy bay (tắt cả Wi-Fi nếu đang bật). Đóng app, mở lại từ màn hình chính; mở kho bằng mật khẩu; thêm một giao dịch thử. Chờ Đã lưu mã hóa, đóng/mở lại, kiểm tra giao dịch. Xóa giao dịch thử sau kiểm tra. Không xóa dữ liệu Safari.
-- Tất cả tài nguyên app chính được lưu bằng Service Worker; dữ liệu cục bộ vẫn dùng kho V4.2. Khả năng lưu ngoại tuyến còn phụ thuộc iOS/trình duyệt không dọn cache/IndexedDB. Không thể bảo đảm lưu vĩnh viễn chỉ với trình duyệt. Giữ bản sao mã hóa riêng.
-- Đồng bộ là bản chụp đầy đủ, không phải hàng đợi giao dịch riêng. Khi có mạng, app mở, kho mở và đã nhập mật khẩu đồng bộ trong phiên, app kiểm tra phiên bản rồi sao lưu thay đổi. Không lưu mật khẩu dạng thuần qua phiên. Nếu xung đột, giữ dữ liệu cục bộ, lưu riêng cả hai bản rồi dùng công cụ đối chiếu V4.2. Không ghi đè tự động khi cả hai bên đổi.
-- Trung tâm hệ thống hiển thị trạng thái thay đổi chưa sao lưu, thời điểm sao lưu gần nhất và cảnh báo ước tính kích thước. Chưa đếm chính xác số giao dịch thay đổi riêng lẻ. Đối soát số dư thực tế vẫn nhập thủ công.
-
-5. GIỚI HẠN KIỂM THỬ
-- Đã kiểm tra cú pháp JS, logic ngày tháng (bao gồm giao năm, tuần qua năm, ngày nhuận), ngân sách, định kỳ, AES-GCM, từ chối sai mật khẩu, tương thích V4.2, sao lưu mã hóa, giả lập API và chống xung đột.
-- Đã kiểm tra giao diện Chromium 430 x 932 với bộ nhớ giả lập và đồng hồ giả lập, không lỗi JS trong các ca kiểm thử; Service Worker được kiểm tra bằng Cache API giả lập.
-- Môi trường chặn localhost và origin thử nghiệm; chưa chạy Service Worker/IndexedDB thực tế trong Safari hoặc thử chế độ máy bay/tắt nguồn iPhone. Chưa kiểm toán bảo mật độc lập. Cần kiểm tra trực tiếp trước khi sử dụng dữ liệu quan trọng.
-- Finance Pro và TimeFlow vẫn cùng hostname; scope của cache tách riêng, nhưng cùng origin không phải cách ly bảo mật hoàn toàn. Không lưu mật khẩu ngân hàng, giấy tờ nhạy cảm. Không đổi hostname khi chưa có kế hoạch sao lưu/khôi phục.
+1. Trước khi cập nhật: mở kho V4.3, xuất bản sao mã hóa cục bộ và lưu riêng bản máy chủ vào Tệp. Kiểm tra có thể giải mã, giữ mật khẩu riêng. Không tải bản sao, ACCESS_TOKEN hay khóa lên GitHub. Không gỡ app hoặc xóa dữ liệu Safari.
+2. Cập nhật toàn bộ 14 file website lên repository hiện tại, giữ nguyên URL. Đợi GitHub Actions thành công, mở app có mạng, kiểm tra bản 5.0 và dữ liệu cũ. Không hạ cấp V4.3 sau khi đã ghi dữ liệu p50 mới vì V4.3 không biết trường mới.
+3. Kiểm tra ngoại tuyến trong Cài đặt; chỉ thử chế độ máy bay khi bộ nhớ tài nguyên báo sẵn sàng. Thử thêm một giao dịch mẫu, chờ ghi kho, đóng/mở và kiểm tra, bật mạng, mở khóa đồng bộ phiên; xóa giao dịch mẫu. Không thay đổi đồng hồ iPhone đang dùng để kiểm thử.
+4. Công cụ mới: Tổng quan có tìm kiếm, hỏi đáp, mô phỏng. Kế hoạch có mua sắm, giá, bảo hành, quỹ dự phòng mục tiêu, ngoại tệ tham khảo và dòng tiền dự kiến. Báo cáo có tổng kết năm và phí định kỳ. Cài đặt có giờ thông báo và kiểm tra bản máy chủ. Nhắc cuối ngày qua Web Push là thông báo chung, cần Internet và đồng bộ lịch nhắc. Không có giao dịch ngân hàng thật hoặc API AI.
+5. D1 giữ nguyên. Tính năng R2 tùy chọn cần bản server riêng; có thể bỏ qua toàn bộ phần R2. R2 lưu các bản mã hóa độc lập, ảnh mã hóa riêng; tối đa 50 MB dữ liệu mã hóa mỗi bản theo client, 10 MB mỗi phần phía server, 200 ảnh. Không thay thế đồng bộ D1 1,8 MB. Không tự động tạo bản R2. Khôi phục bằng cách kiểm tra rồi xuất file mã hóa, dùng chức năng khôi phục bản mã hóa hiện có sau khi sao lưu bản hiện tại. R2 có thể phát sinh phí, không có giới hạn tổng chi phí trong mã; bản tải dở có thể để lại phần ảnh chưa có index, quản lý bằng dashboard riêng. Chưa thử R2 thật; chỉ triển khai trên môi trường thử trước khi dùng dữ liệu thật.
+6. Cách ly TimeFlow: chưa chuyển hostname. Muốn cách ly, dùng hostname riêng đáng tin cậy cho Finance, không chia sẻ origin với TimeFlow. Sao lưu và kiểm tra giải mã cả hai bản; dựng web mới bằng mã nguồn này, cấu hình WEB_ORIGIN ở máy chủ Finance đúng hostname mới (không chỉnh Worker TimeFlow). Mở web mới, phục hồi bản mã hóa, bật kho cục bộ mới, cấu hình riêng server, kiểm tra số dư, ảnh, đồng bộ và đăng ký thông báo lại. Không xóa bản cũ khi chưa xác minh. Passkey và bộ nhớ browser theo origin; cần đăng ký lại. Nếu không thực hiện chuyển, không coi đã cách ly.
+7. Giới hạn: chưa đồng bộ delta từng giao dịch; giữ CAS bản chụp và công cụ hợp nhất chọn lọc V4.2. Ngoại tệ chỉ là sổ theo dõi/tỷ giá nhập tay, không phải sổ cái đa tiền tệ; dòng tiền dự kiến nhập tay, không tự tính toàn bộ định kỳ. Q&A theo mẫu câu, không LLM. Không có bảo đảm lưu vĩnh viễn. Không kiểm toán bảo mật độc lập, chưa thử Safari/R2/Push thật. UI lấy cảm hứng iOS, vẫn là PWA. Không xác nhận cải thiện tốc độ khởi động bằng benchmark. Icon iOS có thể lưu đệm; không xóa app cũ trước khi sao lưu.
