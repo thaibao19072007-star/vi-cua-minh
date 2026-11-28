@@ -1,8 +1,8 @@
-FINANCE PRO V7.0 RC1 — ENGINEERING EDITION (release candidate, chưa Stable)
-1. Giữ ZIP Beta 3 và sao lưu mã hóa iPhone + bản máy chủ riêng; kiểm tra giải mã bằng dữ liệu mẫu. Không tải bản sao, khóa, token hoặc mật khẩu lên GitHub.
-2. Giải nén ZIP website; tải toàn bộ 28 file vào đúng thư mục GitHub Pages hiện tại. Không đổi origin, scope, URL hoặc manifest ID. Không cần CMD hay cập nhật Worker.
-3. Khi GitHub Pages triển khai xong, đóng/mở app khi có mạng. Kiểm tra FINANCE PRO · 7.0 RC1, mở kho cũ, kiểm tra số dư và giao dịch. Không xóa app hoặc Safari data.
-4. Cài đặt > Engineering Center > Kiểm tra bộ phát hành: đọc cache, so SHA-256 với release.json. Không đọc dữ liệu tài chính, không gửi mạng. Nếu chưa xác minh được hoặc có lỗi, không nhập dữ liệu mới; mở lại khi có mạng và kiểm tra lại. Hash không phải chữ ký số hoặc bảo đảm nguồn tin cậy.
-5. Kiểm tra ngoại tuyến và đồng bộ hiện tại bằng dữ liệu mẫu. Giữ nguyên vault, D1 snapshot, thông báo và các lab. Không kích hoạt R2/Cloud Lab; không nhập dữ liệu thật vào lab.
-6. Nếu có lỗi, dừng nhập mới; giữ bản sao, xem tài liệu release gates. Không tự hạ cấp sau khi có dữ liệu mới. Không xóa kho để ép cập nhật.
-7. Bộ Engineering Source riêng dành cho repo thử nghiệm, không upload toàn bộ lên GitHub Pages đang chạy. Không có dịch vụ trả phí nào được kích hoạt. Chưa kiểm thử Safari/Cloudflare thật hoặc kiểm toán độc lập.
+FINANCE PRO V7.0 RC2 — PRODUCTION READINESS (release candidate, chưa Stable)
+1. Giữ ZIP RC1 và sao lưu mã hóa iPhone + bản máy chủ riêng; xác minh khả năng giải mã bằng chức năng kiểm tra bản sao, không ghi đè kho. Không tải bản sao, khóa, token hoặc mật khẩu lên GitHub.
+2. Giải nén ZIP website; tải toàn bộ 28 file vào đúng thư mục GitHub Pages hiện tại trong một commit. Không đổi origin, scope, URL hoặc manifest ID. Không cần CMD hay cập nhật Worker Cloudflare.
+3. Đợi GitHub Pages triển khai thành công. Mở app có mạng để trình duyệt tìm bản mới; sau đó đóng tất cả cửa sổ/tab Finance Pro và mở lại. Có thể vẫn thấy RC1 khi bản mới còn chờ. Không xóa app hoặc Safari data.
+4. Kiểm tra FINANCE PRO · 7.0 RC2. Cài đặt > Engineering Center > Kiểm tra bộ phát hành. RC2 xác minh SHA-256 khi cài và chỉ phục hồi tài nguyên thiếu nếu đúng mã băm của bản phát hành. Chưa phải chữ ký số/kiểm toán. Không ghi đè dữ liệu tài chính.
+5. Kiểm tra giao dịch cũ, số dư, mở kho, offline và đồng bộ hiện tại. Chạy thử khôi phục trên dữ liệu mẫu, không nhập bản sao thử vào kho thật. Giữ nguyên vault, D1 snapshot, thông báo và các lab. Không kích hoạt R2/Cloud Lab; không nhập dữ liệu thật vào lab.
+6. Nếu thấy lỗi hoặc không xác minh được: dừng nhập mới, giữ bản sao, mở khi có mạng. Nếu vẫn lỗi, xem qa/RC2-DEVICE-CHECKLIST.md trong bộ Source. Không xóa kho hoặc cache để ép cập nhật. Không tự hạ cấp sau khi có dữ liệu mới. Giữ phiên bản đã triển khai bất biến; sửa tài nguyên phải phát hành với cache/version mới.
+7. Bộ Engineering Source riêng dành cho repo thử nghiệm, không upload toàn bộ lên GitHub Pages đang chạy. Không dịch vụ trả phí. Chưa kiểm thử Safari/Cloudflare thật hoặc kiểm toán độc lập. Kiểm thử Chromium loopback bị chính sách môi trường chặn; UI test sử dụng lưu trữ mô phỏng.
