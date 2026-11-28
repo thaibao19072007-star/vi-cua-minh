@@ -28,6 +28,21 @@ const FP70=(()=>{
  // Forecast is explicitly a scenario, not an automated posting engine.
  function forecast(n,now,days,delta=0){if(!Number.isInteger(days)||days<1||days>365||!Number.isSafeInteger(delta))throw Error('Kịch bản không hợp lệ');let start=Date.parse(now+'T00:00:00Z');if(!Number.isFinite(start)||new Date(start).toISOString().slice(0,10)!==now)throw Error('Ngày không hợp lệ');let bal=n.wallets.reduce((s,w)=>s+BigInt(w.opening),0n),map=new Map();const sign=t=>t.type==='income'?BigInt(t.amount):t.type==='expense'?-BigInt(t.amount):0n;for(let t of n.transactions){if(t.date<=now)bal+=sign(t);else map.set(t.date,(map.get(t.date)||0n)+sign(t))}for(let t of n.pro?.p50?.cashplans||[])if(t.date>now)map.set(t.date,(map.get(t.date)||0n)+sign(t));let rows=[],min=bal,opening=bal;for(let i=1;i<=days;i++){let d=new Date(start+i*86400000).toISOString().slice(0,10);bal+=(map.get(d)||0n)+BigInt(delta);if(bal<min)min=bal;rows.push({date:d,balance:String(bal)})}return {opening:String(opening),end:String(bal),min:String(min),rows}}
  function matchBlob(a,b){return a?.format==='finance-encrypted-v1'&&b?.format===a.format&&a.salt===b.salt&&a.iv===b.iv&&a.ciphertext===b.ciphertext}
- return {F,MAX,recovery,create,open,rewrap,rotate,fingerprint,forecast,normalized,matchBlob};
+ async function recoveryDrill(){
+   const sample={format:'finance-pro-v3',data:{transactions:[{id:'sample-only',amount:25000,type:'expense',date:'2026-01-01'}]},photos:{}};
+   const pass='sample-'+crypto.randomUUID(), rk=recovery(), expected=JSON.stringify(sample);
+   const archive=await create(sample,pass,rk,{compress:false});
+   // Simulate a file round trip, not a write to the live database.
+   const read=JSON.parse(JSON.stringify(archive));
+   const password=JSON.stringify(await open(read,pass))===expected;
+   const recoveryKey=JSON.stringify(await open(read,rk,'recovery'))===expected;
+   const reject=async(fn)=>{try{await fn();return false}catch{return true}};
+   const wrongPassword=await reject(()=>open(read,pass+'-incorrect'));
+   const wrongKey=await reject(()=>open(read,recovery(),'recovery'));
+   const changed=JSON.parse(JSON.stringify(read));changed.payload.ct=(changed.payload.ct[0]==='A'?'B':'A')+changed.payload.ct.slice(1);
+   const tamper=await reject(()=>open(changed,pass));
+   return {password,recoveryKey,wrongPassword,wrongKey,tamper};
+ }
+ return {F,MAX,recovery,create,open,rewrap,rotate,fingerprint,forecast,normalized,matchBlob,recoveryDrill};
 })();
 if(typeof module!=='undefined')module.exports=FP70;
