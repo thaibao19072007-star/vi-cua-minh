@@ -1,0 +1,27 @@
+VÍ CỦA MÌNH – FINANCE PRO V2.0
+=============================
+CẬP NHẬT IPHONE (GIỮ ĐƯỜNG DẪN CŨ)
+1. Trên iPhone, mở V1 > Cài đặt > Sao lưu JSON. Lưu vào Tệp riêng tư.
+2. Giải nén ZIP V2. Mở repository vi-cua-minh hiện tại, Add file > Upload files.
+3. Tải toàn bộ 8 file bên trong ZIP lên THƯ MỤC GỐC, thay thế file trùng tên. Commit changes.
+4. Kiểm tra Actions và Settings > Pages. Giữ main / (root).
+5. Mở lại app từ màn hình chính khi có Internet. Nếu còn giao diện cũ, đóng app rồi mở lại. Mở Safari cùng URL để kiểm tra phiên bản. Không xóa app trước khi sao lưu.
+6. V2 đọc khóa dữ liệu V1 trên cùng vùng lưu trữ và chuyển thành ví chính. Nếu dữ liệu chưa xuất hiện, vào Cài đặt > Khôi phục JSON, chọn bản sao V1. Bản V1 không bị xóa khi chuyển đổi.
+7. Nếu chưa cài app: Safari > Chia sẻ > Thêm vào màn hình chính.
+
+SỬ DỤNG
+- Tổng quan: số dư ghi nhận đến cuối tháng đang xem, thu/chi, mức ngân sách còn lại.
+- Nút +: thu, chi hoặc ghi nhận chuyển tiền giữa hai ví. Chuyển nội bộ không tính vào thu/chi. Đây là ghi sổ, không chuyển tiền thật.
+- Cài đặt > Quản lý ví: tạo ví và số dư ban đầu. Không nhập lại số dư hiện tại nếu đã có giao dịch.
+- Kế hoạch: giới hạn tổng tháng và từng danh mục, cảnh báo trong ứng dụng từ 80%, theo dõi tiết kiệm. Mục tiêu tiết kiệm là chỉ số theo dõi, không tự thay đổi số dư.
+- Giao dịch định kỳ: nhắc trong ứng dụng khi đến hạn. Chỉ ghi vào sổ khi xác nhận đã thực hiện. Nếu có nhiều kỳ quá hạn, xác nhận từng kỳ hoặc bỏ qua.
+- Báo cáo: biểu đồ chi theo nhóm, thu chi 6 tháng, so sánh tháng trước.
+- Cài đặt: danh mục, giao diện, xuất CSV, sao lưu/khôi phục JSON. Khôi phục thay thế dữ liệu V2 hiện tại, hãy sao lưu trước.
+
+BẢO MẬT VÀ GIỚI HẠN
+- Không có tài khoản ngân hàng liên kết, không yêu cầu CCCD, không có máy chủ dữ liệu hay đồng bộ đám mây.
+- Dữ liệu lưu cục bộ bằng localStorage; không mã hóa riêng và có thể mất khi xóa dữ liệu web hoặc gỡ app. Sao lưu định kỳ và bảo vệ điện thoại.
+- Không đưa JSON/CSV cá nhân lên GitHub công khai. Chỉ tải mã nguồn.
+- PWA có mã hỗ trợ offline sau lần mở online thành công. Chưa thử trên Safari thực tế.
+- Không có Web Push nền hoặc thông báo màn hình khóa. Nhắc định kỳ và ngân sách chỉ hiển thị trong app.
+- Đơn vị VNĐ; không có kết nối giao dịch thật hoặc tự chuyển tiền.
