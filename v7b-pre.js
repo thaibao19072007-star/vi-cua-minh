@@ -2,7 +2,7 @@
 function install7B(){
  const prevSettings=settingsV3,prevRender=render;
  settingsV3=()=>settingsPanel41('sync7b','Sovereign Sync','Đối chiếu ba phiên bản · Beta Preview',card(`<div class="stack">${B('Đối chiếu thay đổi từng giao dịch','compare7b')}${B('Lưu riêng bản máy chủ (.json)','exportRemote4')}${B('Kiểm tra bản sao máy chủ','verifyCloud50')}${B('Lịch sử bản sao','historyCloud4')}</div>`+muted('Không tự ghi lên máy chủ. Dùng bản gốc từ lần đồng bộ trước; nếu không còn lịch sử, dừng để bảo vệ dữ liệu.')))+prevSettings();
- render=()=>{prevRender();if(!locked&&!locking4){document.querySelector('.eyebrow').textContent='FINANCE PRO · 7.0 B2';document.querySelector('.security-edition').textContent='Sovereign Sync · Beta Preview'}};
+ render=()=>{prevRender();if(!locked&&!locking4){document.querySelector('.eyebrow').textContent='FINANCE PRO · 7.0 B3';document.querySelector('.security-edition').textContent='Sovereign Sync · Beta Preview'}};
  Object.assign(actions,{compare7b:()=>{
   if(data.pro.hide)return notify('Tắt ẩn số dư để xem rõ dữ liệu trước khi đối chiếu.');
   if(locked||locking4||blocked||failed4||syncBusy4)return notify('Mở kho và chờ lưu/đồng bộ hoàn tất trước.');
