@@ -1,27 +1,27 @@
-VÍ CỦA MÌNH – FINANCE PRO V2.0
-=============================
-CẬP NHẬT IPHONE (GIỮ ĐƯỜNG DẪN CŨ)
-1. Trên iPhone, mở V1 > Cài đặt > Sao lưu JSON. Lưu vào Tệp riêng tư.
-2. Giải nén ZIP V2. Mở repository vi-cua-minh hiện tại, Add file > Upload files.
-3. Tải toàn bộ 8 file bên trong ZIP lên THƯ MỤC GỐC, thay thế file trùng tên. Commit changes.
-4. Kiểm tra Actions và Settings > Pages. Giữ main / (root).
-5. Mở lại app từ màn hình chính khi có Internet. Nếu còn giao diện cũ, đóng app rồi mở lại. Mở Safari cùng URL để kiểm tra phiên bản. Không xóa app trước khi sao lưu.
-6. V2 đọc khóa dữ liệu V1 trên cùng vùng lưu trữ và chuyển thành ví chính. Nếu dữ liệu chưa xuất hiện, vào Cài đặt > Khôi phục JSON, chọn bản sao V1. Bản V1 không bị xóa khi chuyển đổi.
-7. Nếu chưa cài app: Safari > Chia sẻ > Thêm vào màn hình chính.
+VÍ CỦA MÌNH PRO 3.0 — SMART FINANCE
 
-SỬ DỤNG
-- Tổng quan: số dư ghi nhận đến cuối tháng đang xem, thu/chi, mức ngân sách còn lại.
-- Nút +: thu, chi hoặc ghi nhận chuyển tiền giữa hai ví. Chuyển nội bộ không tính vào thu/chi. Đây là ghi sổ, không chuyển tiền thật.
-- Cài đặt > Quản lý ví: tạo ví và số dư ban đầu. Không nhập lại số dư hiện tại nếu đã có giao dịch.
-- Kế hoạch: giới hạn tổng tháng và từng danh mục, cảnh báo trong ứng dụng từ 80%, theo dõi tiết kiệm. Mục tiêu tiết kiệm là chỉ số theo dõi, không tự thay đổi số dư.
-- Giao dịch định kỳ: nhắc trong ứng dụng khi đến hạn. Chỉ ghi vào sổ khi xác nhận đã thực hiện. Nếu có nhiều kỳ quá hạn, xác nhận từng kỳ hoặc bỏ qua.
-- Báo cáo: biểu đồ chi theo nhóm, thu chi 6 tháng, so sánh tháng trước.
-- Cài đặt: danh mục, giao diện, xuất CSV, sao lưu/khôi phục JSON. Khôi phục thay thế dữ liệu V2 hiện tại, hãy sao lưu trước.
+CẬP NHẬT (GitHub Pages)
+1. Mở V2.1 trên iPhone > Cài đặt > Sao lưu JSON. Lưu riêng vào Tệp/iCloud hoặc laptop. Không đưa bản sao lên GitHub.
+2. Giải nén Finance-Pro-V3-Web.zip. Tải tất cả file bên trong lên thư mục gốc repo vi-cua-minh (ghi đè). Commit changes. Không upload ZIP nguyên, không upload gói server.
+3. Giữ nguyên URL https://thaibao19072007-star.github.io/vi-cua-minh/ và biểu tượng PWA đã cài. Khi Actions thành công, mở lại PWA có mạng. Nếu vẫn V2.1, đóng/mở lại; không xóa website data hoặc gỡ app trước khi sao lưu.
+4. Kiểm tra các số dư và giao dịch cũ. V3 giữ storage key vi-cua-minh-v2, schema V2 và thêm trường pro. Nếu mất dữ liệu, nhập JSON V1/V2/V3 đã lưu. V3 xuất JSON mới có cả ảnh hóa đơn.
+5. Thử thêm giao dịch nhỏ, đóng/mở app, xóa thử/khôi phục trong Thùng rác. Đối chiếu số dư.
 
-BẢO MẬT VÀ GIỚI HẠN
-- Không có tài khoản ngân hàng liên kết, không yêu cầu CCCD, không có máy chủ dữ liệu hay đồng bộ đám mây.
-- Dữ liệu lưu cục bộ bằng localStorage; không mã hóa riêng và có thể mất khi xóa dữ liệu web hoặc gỡ app. Sao lưu định kỳ và bảo vệ điện thoại.
-- Không đưa JSON/CSV cá nhân lên GitHub công khai. Chỉ tải mã nguồn.
-- PWA có mã hỗ trợ offline sau lần mở online thành công. Chưa thử trên Safari thực tế.
-- Không có Web Push nền hoặc thông báo màn hình khóa. Nhắc định kỳ và ngân sách chỉ hiển thị trong app.
-- Đơn vị VNĐ; không có kết nối giao dịch thật hoặc tự chuyển tiền.
+TÍNH NĂNG
+- Tổng quan > Công cụ nhanh: Lịch chi tiêu, Khoản vay, Hóa đơn, Đăng ký, Chia tiền, Thùng rác. Nợ và chia tiền là sổ theo dõi, không tự chuyển tiền hoặc đổi số dư; nếu cần, ghi giao dịch thực tế riêng.
+- Giao dịch: nút kẹp giấy thêm ảnh hóa đơn (JPEG/PNG/WebP; HEIC tùy trình duyệt), bấm Hóa đơn để xem. Ảnh được thu nhỏ và lưu IndexedDB.
+- Hóa đơn/đăng ký: khi xác nhận đã thanh toán, ghi một khoản chi và chuyển kỳ tiếp theo. Không tự thanh toán. Hạn mức ngày áp dụng tháng hiện tại; cảnh báo bất thường khi khoản gần nhất >=2,5 lần trung vị của ít nhất 5 khoản cùng nhóm trước đó. Dự báo chỉ dựa trên nhịp thu chi đã ghi, không bảo đảm.
+- Báo cáo tuần/tháng/quý/năm: tuần hiện tại nếu đang xem tháng này, tuần chứa ngày 1 nếu xem tháng khác; kèm biểu đồ 6 tháng.
+- Cài đặt: 6 bảng màu, giao diện sáng/tối, ảnh đại diện và biểu tượng trong app; icon màn hình chính iOS không đổi tự động. Ẩn số dư là tính năng riêng tư khi xem, không phải mã hóa.
+- PIN 6–12 số, lưu dạng dẫn xuất PBKDF2, mở khóa cục bộ. Có tùy chọn Passkey WebAuthn (ES256, xác minh người dùng, chữ ký, challenge, origin); cần thiết bị tương thích, chưa kiểm thử Safari. PIN/Passkey chỉ khóa giao diện, không chống người có quyền đọc bộ nhớ trình duyệt. Không quên PIN; nếu mất, dùng bản sao lưu trên cài đặt mới sau khi đã bảo đảm dữ liệu. Không dùng PIN ngân hàng.
+- LocalStorage giữ bản chính để tương thích V2; IndexedDB giữ bản sao và ảnh. Yêu cầu persistent storage là tùy trình duyệt. Không bảo đảm lưu vĩnh viễn. Đừng mở nhiều tab để chỉnh cùng lúc; app từ chối ghi nếu phát hiện bản khác. Sao lưu mã hóa định kỳ và giữ ở nơi riêng tư. Khóa máy hoặc đóng tab không tự xóa dữ liệu. Xóa dữ liệu trang, gỡ PWA hoặc mất máy có thể làm mất cả 2 bản cục bộ.
+- Sao lưu mã hóa: AES-GCM 256 bit, PBKDF2 SHA-256 600.000 vòng, salt và IV ngẫu nhiên. Mật khẩu riêng >=12 ký tự, nên là cụm dài khó đoán; không gửi mật khẩu cho máy chủ. Mất mật khẩu không giải mã được. Bản JSON/CSV thường không mã hóa. Nếu chọn ẩn số dư, CSV vẫn chứa dữ liệu thật.
+
+CLOUD (TÙY CHỌN)
+Cần gói Finance-Pro-V3-Server.zip và một Worker + D1 riêng, không dùng TimeFlow. Không cần để sử dụng các tính năng offline. Chỉ triển khai khi tài khoản đủ điều kiện; nhờ phụ huynh/người quản lý phù hợp hỗ trợ nếu cần. Xem hướng dẫn trong gói server. Dùng URL Worker do chính mình quản lý. Mã kết nối lưu trên thiết bị, không chia sẻ; không phải mật khẩu mã hóa.
+- Sau khi kết nối, Tải bản mã hóa lên từ thiết bị có dữ liệu gốc. Thiết bị khác dùng cùng URL, mã kết nối và mật khẩu mã hóa, chọn Khôi phục/kéo từ máy chủ. Lưu bản sao trước khi thay thế. Đồng bộ thủ công theo snapshot, không tự gộp; nếu 409, giữ cả hai bản để đối chiếu. Một bản mã hóa tối đa khoảng 1,5 MB (ảnh nhiều có thể vượt); dùng file sao lưu mã hóa nếu quá lớn. Chỉ lưu bản cloud mới nhất.
+- Mở PWA trên iPhone iOS 16.4+; cho phép thông báo, đồng bộ hạn, thử gửi. Worker chỉ nhận mốc giờ + đăng ký push, không nhận số tiền/tên hóa đơn. Cần đồng bộ lại sau khi đổi lịch, thanh toán hoặc đổi múi giờ; lịch nhắc trong 90 ngày. Giờ nhắc 08:00. Có thể đến chậm hoặc bị bỏ lỡ; không thay báo thức hệ thống. Tắt thông báo khi không dùng.
+
+BẢO MẬT / KIỂM THỬ
+- Mã nguồn công khai không chứa khóa; không đăng khóa, hóa đơn, dữ liệu tài chính hoặc file backup. GitHub Pages cùng hostname với các dự án khác có chung origin; chỉ triển khai mã đáng tin cậy trên hostname đó. PIN không phải kho mã hóa trên thiết bị. Mã chưa được kiểm toán độc lập.
+- Kiểm thử Node VM: chuyển schema V2, giữ giao dịch, số dư/chuyển ví, thùng rác, chia tiền, ngày định kỳ, sinh lịch nhắc, validation, hàm render, AES-GCM giải mã/sai mật khẩu, PIN hash, LocalStorage mô phỏng. Kiểm tra cú pháp JS. Không chạy được trình duyệt localhost do chính sách môi trường; chưa kiểm thử IDB thật, giao diện Safari, offline, Passkey thật hoặc Worker trên cloud.
