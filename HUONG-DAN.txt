@@ -1,21 +1,26 @@
-FINANCE PRO V5.1 – BẢN NÂNG CẤP CÔNG CỤ TÀI CHÍNH
-1. Sao lưu mã hóa cục bộ và bản máy chủ vào Tệp/iCloud, kiểm tra giải mã được trước khi cập nhật.
-2. Tải 15 file trong ZIP lên đúng repository và thư mục xuất bản GitHub Pages hiện tại. Không tải file dữ liệu cá nhân. Không thay đổi URL.
-3. Sau khi deploy, mở app khi có Internet, kiểm tra phiên bản 5.1, mở kho bằng mật khẩu hiện tại, kiểm tra số dư và dữ liệu cũ.
-4. Tổng quan: Lịch tài chính, Giao dịch yêu thích (mẫu V4), Máy tính, Chi nhiều danh mục, Ngân sách tuần. Kế hoạch: Sổ ghi chú, tiền chờ nhận, kiểm đếm tiền mặt.
-5. Ngân sách tuần độc lập ngân sách tháng. Khoản chờ nhận và lịch dự kiến không tự ghi sổ; một lần chia chi ghi hai dòng giao dịch. Kiểm đếm không chỉnh số dư.
-6. Cài đặt > Ngoại tuyến: kiểm tra đủ tài nguyên 5.1 trước khi thử chế độ máy bay. Đóng/mở app và kiểm tra lưu mã hóa; kết nối lại và bật đồng bộ trong phiên.
-7. Không cần thay đổi Cloudflare, khóa, R2, D1, SQL hay CMD. Bản này giữ đồng bộ bản chụp có kiểm tra xung đột; R2 vẫn tùy chọn thủ công. Không hạ cấp nếu đã ghi dữ liệu V5.1: bản V5.0 không hiểu trường p51. Giữ bản sao trước cập nhật.
-8. Kiểm thử: Node WebCrypto và logic 50.000 dòng, Service Worker/API giả lập, Chromium 430x932 với lưu trữ giả lập. Chưa thử Safari/IndexedDB và máy chủ thực tế, chưa kiểm toán bảo mật. Không bảo đảm lưu vĩnh viễn; sao lưu định kỳ.
-9. Chưa triển khai đồng bộ từng giao dịch, R2 tự động, CSV import, danh mục cha-con, điểm sức khỏe tài chính, nhật ký sửa từng giao dịch, cách ly hostname, tái cấu trúc toàn diện hoặc rollback tự động.
+FINANCE PRO V6.0 – ULTIMATE SECURITY EDITION (PREVIEW 1)
+Nền tảng: V5.1 Web + Security UI. 18 file website.
 
-TÀI LIỆU V5.0 THAM KHẢO (các số phiên bản và file trong phần dưới đã cũ):
-FINANCE PRO V5.0 – PREMIUM PERSONAL FINANCE (BẢN THỬ NGHIỆM)
+CÀI ĐẶT AN TOÀN
+1. Trên iPhone V5.1, mở kho, xuất bản sao mã hóa cục bộ và bản máy chủ .json vào Tệp/iCloud; kiểm tra giải mã, số lượng giao dịch, số dư và ảnh. Giữ mật khẩu của từng bản. Không đưa bản sao hoặc khóa lên GitHub.
+2. Tải 18 file trong ZIP lên đúng repository/thư mục GitHub Pages cũ. Không đổi URL, không xóa app hoặc dữ liệu Safari. Không cần CMD, SQL hoặc Cloudflare.
+3. Chờ Pages deploy thành công; mở lại khi có mạng. Kiểm tra FINANCE PRO · 6.0, mở kho bằng mật khẩu hiện tại và đối chiếu dữ liệu. Nếu sai, dừng đồng bộ, không ghi đè máy chủ. Không tự hạ cấp sau khi đã ghi bằng V6.
+4. Vào Cài đặt → Ultimate themes → Cyber Elite hoặc OLED Black; nếu muốn Cyber Elite tối, chọn chế độ tối trong nhóm sáng/tối. Có thể giữ màu cũ. Icon màn hình chính iOS có thể vẫn dùng bộ nhớ đệm: không gỡ app để đổi icon trước khi sao lưu.
+5. Cài đặt → Security Center: kiểm tra dữ liệu, trung tâm khôi phục. Tùy chọn khóa khi rời app mặc định TẮT. Thử trên dữ liệu mẫu trước; iOS có thể đình chỉ JavaScript ngay lập tức, không đảm bảo ảnh chụp app switcher được ẩn.
+6. Cài đặt → Ngoại tuyến & tình trạng hệ thống → Kiểm tra ngoại tuyến. Sau khi báo đủ tài nguyên V6.0, thử bật chế độ máy bay + tắt Wi-Fi, đóng/mở app, mở kho, ghi giao dịch mẫu, chờ lưu mã hóa, đóng/mở lại. Có mạng thì bật đồng bộ trong phiên và kiểm tra trạng thái sao lưu. Xóa mẫu sau khi thử.
+7. Đổi mật khẩu kho là chức năng thử nghiệm; CHƯA nên dùng trên kho dữ liệu thật cho đến khi đã thử trên kho mẫu và xác nhận khôi phục được bản sao. Mật khẩu kho mới không đổi mật khẩu sao lưu đám mây hoặc mật khẩu của các bản cũ. Nếu quên mật khẩu kho, PIN/Passkey không thể giải mã.
 
-1. Trước khi cập nhật: mở kho V4.3, xuất bản sao mã hóa cục bộ và lưu riêng bản máy chủ vào Tệp. Kiểm tra có thể giải mã, giữ mật khẩu riêng. Không tải bản sao, ACCESS_TOKEN hay khóa lên GitHub. Không gỡ app hoặc xóa dữ liệu Safari.
-2. Cập nhật toàn bộ 14 file website lên repository hiện tại, giữ nguyên URL. Đợi GitHub Actions thành công, mở app có mạng, kiểm tra bản 5.0 và dữ liệu cũ. Không hạ cấp V4.3 sau khi đã ghi dữ liệu p50 mới vì V4.3 không biết trường mới.
-3. Kiểm tra ngoại tuyến trong Cài đặt; chỉ thử chế độ máy bay khi bộ nhớ tài nguyên báo sẵn sàng. Thử thêm một giao dịch mẫu, chờ ghi kho, đóng/mở và kiểm tra, bật mạng, mở khóa đồng bộ phiên; xóa giao dịch mẫu. Không thay đổi đồng hồ iPhone đang dùng để kiểm thử.
-4. Công cụ mới: Tổng quan có tìm kiếm, hỏi đáp, mô phỏng. Kế hoạch có mua sắm, giá, bảo hành, quỹ dự phòng mục tiêu, ngoại tệ tham khảo và dòng tiền dự kiến. Báo cáo có tổng kết năm và phí định kỳ. Cài đặt có giờ thông báo và kiểm tra bản máy chủ. Nhắc cuối ngày qua Web Push là thông báo chung, cần Internet và đồng bộ lịch nhắc. Không có giao dịch ngân hàng thật hoặc API AI.
-5. D1 giữ nguyên. Tính năng R2 tùy chọn cần bản server riêng; có thể bỏ qua toàn bộ phần R2. R2 lưu các bản mã hóa độc lập, ảnh mã hóa riêng; tối đa 50 MB dữ liệu mã hóa mỗi bản theo client, 10 MB mỗi phần phía server, 200 ảnh. Không thay thế đồng bộ D1 1,8 MB. Không tự động tạo bản R2. Khôi phục bằng cách kiểm tra rồi xuất file mã hóa, dùng chức năng khôi phục bản mã hóa hiện có sau khi sao lưu bản hiện tại. R2 có thể phát sinh phí, không có giới hạn tổng chi phí trong mã; bản tải dở có thể để lại phần ảnh chưa có index, quản lý bằng dashboard riêng. Chưa thử R2 thật; chỉ triển khai trên môi trường thử trước khi dùng dữ liệu thật.
-6. Cách ly TimeFlow: chưa chuyển hostname. Muốn cách ly, dùng hostname riêng đáng tin cậy cho Finance, không chia sẻ origin với TimeFlow. Sao lưu và kiểm tra giải mã cả hai bản; dựng web mới bằng mã nguồn này, cấu hình WEB_ORIGIN ở máy chủ Finance đúng hostname mới (không chỉnh Worker TimeFlow). Mở web mới, phục hồi bản mã hóa, bật kho cục bộ mới, cấu hình riêng server, kiểm tra số dư, ảnh, đồng bộ và đăng ký thông báo lại. Không xóa bản cũ khi chưa xác minh. Passkey và bộ nhớ browser theo origin; cần đăng ký lại. Nếu không thực hiện chuyển, không coi đã cách ly.
-7. Giới hạn: chưa đồng bộ delta từng giao dịch; giữ CAS bản chụp và công cụ hợp nhất chọn lọc V4.2. Ngoại tệ chỉ là sổ theo dõi/tỷ giá nhập tay, không phải sổ cái đa tiền tệ; dòng tiền dự kiến nhập tay, không tự tính toàn bộ định kỳ. Q&A theo mẫu câu, không LLM. Không có bảo đảm lưu vĩnh viễn. Không kiểm toán bảo mật độc lập, chưa thử Safari/R2/Push thật. UI lấy cảm hứng iOS, vẫn là PWA. Không xác nhận cải thiện tốc độ khởi động bằng benchmark. Icon iOS có thể lưu đệm; không xóa app cũ trước khi sao lưu.
+CÔNG CỤ MỚI
+- Ultimate themes: 6 màu cũ được giữ + OLED Black, Titanium, Arctic Blue.
+- Dashboard: 3 khối tùy chọn. Thẻ số dư luôn nằm gần đầu trang.
+- Report Studio: chọn ngày bắt đầu/kết thúc, thu/chi, nhóm chi theo danh mục cha, loại chuyển ví khỏi thu/chi. Web Worker có fallback cục bộ; PDF/Excel cũ vẫn xuất theo kỳ báo cáo cũ.
+- Nhập CSV: UTF-8, dấu phẩy, dòng đầu date,type,amount,note,category. Ví dụ 2026-12-01,expense,25000,An sang,food. Loại income/expense, số tiền VNĐ nguyên dương, mã danh mục đang tồn tại. Chọn ví, xem trước, xác nhận. Bỏ qua dòng giống hệt (có thể là giao dịch thật giống nhau; kiểm tra trước khi nhập). Không tự nhận dạng mọi định dạng ngân hàng.
+- Nhật ký giao dịch: 150 thay đổi mới nhất qua commit, không phải lịch sử chống sửa hay lịch sử đầy đủ khi khôi phục bản sao.
+- PIN: tăng độ trễ từ lần sai thứ 5 trong phiên JS; không phải giới hạn phía máy chủ, có thể bị đặt lại khi tải lại trang.
+- Phân trang 60 giao dịch, không phải virtual scrolling.
+
+GIỚI HẠN / KHÔNG TRIỂN KHAI
+- Không thay đổi Worker/D1 hoặc R2, không kích hoạt dịch vụ trả phí. Vẫn đồng bộ bản chụp D1 (1,8 MB), R2 tùy chọn như V5.0. Không có thu hồi phiên máy chủ, đồng bộ từng giao dịch, sao lưu R2 tự động, cách ly hostname, rollback tự động hoặc kiểm toán OWASP hoàn chỉnh.
+- Không thay đổi định dạng kho V4 và khóa dữ liệu cũ. Không lưu mật khẩu giải mã dạng thuần để tiện đồng bộ. Dữ liệu cục bộ có thể mất do trình duyệt xóa bộ nhớ; cần sao lưu riêng.
+- Kiểm thử Node WebCrypto thật, IDB/API/SW giả lập, Chromium 430×932 với lưu trữ giả lập. Chưa kiểm thử Safari, IndexedDB thật, API Cloudflare thật, Web Worker thật hoặc chạy offline thực tế. Không dùng tính năng mới có tác động lớn trên dữ liệu thật trước khi kiểm tra.
+- Không chứng nhận bảo mật, không đảm bảo lưu vĩnh viễn. Hostname GitHub Pages chung với TimeFlow chưa cách ly hoàn toàn. Không lưu mật khẩu ngân hàng, số giấy tờ, thông tin thẻ.
