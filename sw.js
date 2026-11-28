@@ -1,11 +1,11 @@
 'use strict';
-const CACHE='vi-cua-minh-v5-500-offline';
-const ASSETS=['./','./index.html','./style.css?v=500','./app.js?v=500','./v50-pre.js?v=500','./v3-pre.js?v=500','./v4-pre.js?v=500','./v42-pre.js?v=500','./v43-pre.js?v=500','./manifest.webmanifest?v=50','./apple-touch-icon-finance.png','./icon-192.png?v=50','./icon-512.png?v=50','./icon-192.png'];
+const CACHE='vi-cua-minh-v5-510-offline';
+const ASSETS=['./','./index.html','./style.css?v=510','./app.js?v=510','./v51-pre.js?v=510','./v50-pre.js?v=510','./v3-pre.js?v=510','./v4-pre.js?v=510','./v42-pre.js?v=510','./v43-pre.js?v=510','./manifest.webmanifest?v=50','./apple-touch-icon-finance.png','./icon-192.png?v=50','./icon-512.png?v=50','./icon-192.png'];
 const urls=new Set(ASSETS.map(a=>new URL(a,self.registration.scope).href));
 // One coherent app shell per release. Do not cache API or other apps' requests.
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);try{await c.addAll(ASSETS.map(a=>new Request(new URL(a,self.registration.scope),{cache:'reload'})))}catch(err){await caches.delete(CACHE);throw err}await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await self.clients.claim();for(const k of await caches.keys())if(k.startsWith('vi-cua-minh-')&&k!==CACHE)await caches.delete(k)})()));
 self.addEventListener('fetch',e=>{let r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;if(r.mode==='navigate'){e.respondWith((async()=>{let c=await caches.open(CACHE);return await c.match(new URL('./index.html',self.registration.scope))||fetch(r)})());return}if(urls.has(r.url))e.respondWith((async()=>{let c=await caches.open(CACHE);return await c.match(r)||fetch(r)})())});
-self.addEventListener('message',e=>{if(e.data?.type==='FP43_STATUS'&&e.ports[0])e.waitUntil((async()=>{let c=await caches.open(CACHE),all=await Promise.all([...urls].map(u=>c.match(u)));e.ports[0].postMessage({version:'5.0',ready:all.every(Boolean)})})())});
+self.addEventListener('message',e=>{if(e.data?.type==='FP43_STATUS'&&e.ports[0])e.waitUntil((async()=>{let c=await caches.open(CACHE),all=await Promise.all([...urls].map(u=>c.match(u)));e.ports[0].postMessage({version:'5.1',ready:all.every(Boolean)})})())});
 self.addEventListener('push',e=>{let msg={};try{msg=e.data?.json()||{}}catch{}e.waitUntil(self.registration.showNotification('Finance Pro',{body:msg.body==='test'?'Thông báo thử đã đến thiết bị.':'Bạn có mục tài chính cần kiểm tra.',icon:'./icon-192.png',tag:msg.tag||'finance-reminder'}))});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(async clients=>{let c=clients.find(c=>c.url.startsWith(self.registration.scope));if(c)return c.focus();return self.clients.openWindow('./index.html')}))});

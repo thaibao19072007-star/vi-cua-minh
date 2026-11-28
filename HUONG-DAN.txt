@@ -1,3 +1,15 @@
+FINANCE PRO V5.1 – BẢN NÂNG CẤP CÔNG CỤ TÀI CHÍNH
+1. Sao lưu mã hóa cục bộ và bản máy chủ vào Tệp/iCloud, kiểm tra giải mã được trước khi cập nhật.
+2. Tải 15 file trong ZIP lên đúng repository và thư mục xuất bản GitHub Pages hiện tại. Không tải file dữ liệu cá nhân. Không thay đổi URL.
+3. Sau khi deploy, mở app khi có Internet, kiểm tra phiên bản 5.1, mở kho bằng mật khẩu hiện tại, kiểm tra số dư và dữ liệu cũ.
+4. Tổng quan: Lịch tài chính, Giao dịch yêu thích (mẫu V4), Máy tính, Chi nhiều danh mục, Ngân sách tuần. Kế hoạch: Sổ ghi chú, tiền chờ nhận, kiểm đếm tiền mặt.
+5. Ngân sách tuần độc lập ngân sách tháng. Khoản chờ nhận và lịch dự kiến không tự ghi sổ; một lần chia chi ghi hai dòng giao dịch. Kiểm đếm không chỉnh số dư.
+6. Cài đặt > Ngoại tuyến: kiểm tra đủ tài nguyên 5.1 trước khi thử chế độ máy bay. Đóng/mở app và kiểm tra lưu mã hóa; kết nối lại và bật đồng bộ trong phiên.
+7. Không cần thay đổi Cloudflare, khóa, R2, D1, SQL hay CMD. Bản này giữ đồng bộ bản chụp có kiểm tra xung đột; R2 vẫn tùy chọn thủ công. Không hạ cấp nếu đã ghi dữ liệu V5.1: bản V5.0 không hiểu trường p51. Giữ bản sao trước cập nhật.
+8. Kiểm thử: Node WebCrypto và logic 50.000 dòng, Service Worker/API giả lập, Chromium 430x932 với lưu trữ giả lập. Chưa thử Safari/IndexedDB và máy chủ thực tế, chưa kiểm toán bảo mật. Không bảo đảm lưu vĩnh viễn; sao lưu định kỳ.
+9. Chưa triển khai đồng bộ từng giao dịch, R2 tự động, CSV import, danh mục cha-con, điểm sức khỏe tài chính, nhật ký sửa từng giao dịch, cách ly hostname, tái cấu trúc toàn diện hoặc rollback tự động.
+
+TÀI LIỆU V5.0 THAM KHẢO (các số phiên bản và file trong phần dưới đã cũ):
 FINANCE PRO V5.0 – PREMIUM PERSONAL FINANCE (BẢN THỬ NGHIỆM)
 
 1. Trước khi cập nhật: mở kho V4.3, xuất bản sao mã hóa cục bộ và lưu riêng bản máy chủ vào Tệp. Kiểm tra có thể giải mã, giữ mật khẩu riêng. Không tải bản sao, ACCESS_TOKEN hay khóa lên GitHub. Không gỡ app hoặc xóa dữ liệu Safari.
